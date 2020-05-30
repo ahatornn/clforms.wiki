@@ -1,5 +1,5 @@
-### Запуск приложения
-Давайте посмотрим что происходит когда вы запускаете консольное приложение с clforms. Ниже приведён пример описания точки входа в программу
+### Application launch
+Let's see what happens when you start a console application with clforms. The following is an example of a program entry point description
 ```C#
 /// <summary>
 /// Class of entry point
@@ -16,11 +16,11 @@ class Program
             .Start(new MainWindow());
 }
 ```
-Всё начинается с загрузчика приложения. Его задача подготовить всё необходимое для работы. `AppLoader` создаёт загрузчик приложения по умолчанию, реализующий `IAppBuilder` вызывая метод `CreateDefaultBuilder` с аргументами запуска консольного приложения. Эти аргументы, вы можете получить в момент выполнения программы, обратившись к глобальному объекту `Application`.
+It all starts with the application loader. His task is to prepare everything necessary for work. `AppLoader` creates a default application loader that implements` IAppBuilder` by calling the `CreateDefaultBuilder` method with arguments to launch the console application. These arguments, you can get at the run-time referring to the global object `Application`.
 ```C#
 var args = Application.StartupParameters;
 ```
-`IAppBuilder` также предоставляет доступ к `Microsoft.Extensions.DependencyInjection.IServiceCollection`где вы можете specifies the contract of service descriptors посредством вызова метода `ConfigureServices`. Однако, кажется самым удобным способом регистрации собственных сервисов было бы отдельное место. Для этих целей существует `AppBuilderExtensions` который регистрирует любой пользовательский класс. реализующий `IStartup`. Именно это мы и наблюдаем сразу после вызова метода `CreateDefaultBuilder`
+`IAppBuilder` also provides access to` Microsoft.Extensions.DependencyInjection.IServiceCollection` where you can specifies the contract of service descriptors by calling the `ConfigureServices` method. However, it seems that the most convenient way to register your own services would be a separate place. For these purposes, there is an `AppBuilderExtensions` which registers any custom class implementing` IStartup`. This is exactly what we observe immediately after calling the CreateDefaultBuilder method.
 ```C#
 …
 .UseStartup<Startup>()
@@ -61,12 +61,12 @@ public class Startup : IStartup
     }
 }
 ```
-После подготовки всех необходимых сервисов для будущей работы, выполняется построение приложения и окончательная сборка всех зависимостей для запуска жизненного цикла.
+After preparing all the necessary services for future work, the application is built and the final assembly of all the dependencies is performed to start the life cycle.
 ```C#
 .Build()
 ```
-В этот момент инициализируется collection of service descriptors и регистрируются все пользовательские сервисы.
-> Если вы не переопределяли системные классы, реализующие интерфейсы из списка ниже, то осуществляется регистрация их default implementation
+At this point, the collection of service descriptors is initialized and all user services are registered.
+>If you did not redefine the system classes that implement the interfaces from the list below, then their default implementation is registered
 > * ISystemColors (*Color of a Windows display element*)
 > * IEventLoop (*Event queue processing*)
 > * IPseudographicsProvider (*Represents the standard input, output, and error streams for pseudographics interface*)
@@ -74,8 +74,8 @@ public class Startup : IStartup
 > * IEnvironment (*Provides information about, and means to manipulate, the current environment and platform*)
 > * IApp (*Represents a configured application*)  
 
-После этого выполняется метод `Configure` из указанного ранее `Startup` класса где осуществляется вся подготовительная работа с ранее зарегистрированными сервисами.  
-В завершении вызывается метод `Start` с единственным параметром типа `Window`, который инициализирует главное окно приложения и запускает жизненный цикл, пока пользователь не закрое главное окно
+After that, the `Configure` method from the previously specified` Startup` class is executed where all the preparatory work is done with previously registered services.
+At the end, the `Start` method is called with a single parameter of the` Window` type, which initializes the main application window and starts the life cycle until the user closes the main window
 ```C#
 .Start(new MainWindow());
 ```
