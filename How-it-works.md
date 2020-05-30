@@ -1,4 +1,4 @@
-### Жизненный цикл
+### Запуск приложения
 Давайте посмотрим что происходит когда вы запускаете консольное приложение с clforms. Ниже приведён пример описания точки входа в программу
 ```C#
 /// <summary>
@@ -64,4 +64,18 @@ public class Startup : IStartup
 После подготовки всех необходимых сервисов для будущей работы, выполняется построение приложения и окончательная сборка всех зависимостей для запуска жизненного цикла.
 ```C#
 .Build()
+```
+В этот момент инициализируется collection of service descriptors и регистрируются все пользовательские сервисы.
+> Если вы не переопределяли системные классы, реализующие интерфейсы из списка ниже, то осуществляется регистрация их default implementation
+> * ISystemColors (*Color of a Windows display element*)
+> * IEventLoop (*Event queue processing*)
+> * IPseudographicsProvider (*Represents the standard input, output, and error streams for pseudographics interface*)
+> * IControlLifeCycle (*Represents the life cycle of controls*)
+> * IEnvironment (*Provides information about, and means to manipulate, the current environment and platform*)
+> * IApp (*Represents a configured application*)  
+
+После этого выполняется метод `Configure` из указанного ранее `Startup` класса где осуществляется вся подготовительная работа с ранее зарегистрированными сервисами.  
+В завершении вызывается метод `Start` с единственным параметром типа `Window`, который инициализирует главное окно приложения и запускает жизненный цикл, пока пользователь не закрое главное окно
+```C#
+.Start(new MainWindow());
 ```
