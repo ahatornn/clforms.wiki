@@ -1,4 +1,4 @@
-* [About](https://github.com/Ahatornn/clforms/wiki/About)
+* [Home](https://github.com/Ahatornn/clforms/wiki)
 * [How it works?](https://github.com/Ahatornn/clforms/wiki/How-it-works)
 * [Basic concepts](https://github.com/Ahatornn/clforms/wiki/Basic-concepts)
   * [Measure and visual](https://github.com/Ahatornn/clforms/wiki/Measure-and-Visual)
