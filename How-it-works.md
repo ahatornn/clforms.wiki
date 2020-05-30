@@ -97,6 +97,12 @@ Next, the combination `ALT+F1` is checked, which puts the input focus on the mai
 If the menu is still not open, then the pressed key is passed to it to search for and call the item suitable for the key combination. If this is not found, then the status bar button associated with the key combination is searched and called up.  
 >If you have a menu item and a status bar button with the same hotkey combination then the menu item will always be called, because its handler is higher than that of the status bar.  
 
-If all of the above does not happen, then press `TAB` or` SHIFT+TAB` to change the component with the focus of the input, or if any other key is pressed, it is transferred to the focused component.
+If all of the above does not happen, then press `TAB` or` SHIFT+TAB` to change the component with the focus of the input, or if any other key is pressed, it is transferred to the focused component.  
 
+However, the above does not say what actions into IEventLoop and what they are for. The answer is simple - the only kernel action is `OnLoopEmptyHandler`. Let's see what it is for.  
+![life cycle of measure and visual processing](https://github.com/Ahatornn/clforms/blob/master/Images/lifecycle02.png)  
 
+The last action, when the event queue is empty, is to call the `OnLoopEmpty` event, on which the kernel places a single action, which is the main one for processing system events and render window components.  
+First, there is a check for the current size of the console window. If it has changed since the last commit, the mechanism for redrawing the existing elements of each displayed window on the screen starts.  
+After that, for the current window, the presence of a request for resizing or appearance is checked. If at least one window element requested a resize, the `Arrange` recalculation of each element is started. If there are elements that have changed their size, or previously requested a redraw, the form is drawn in the buffer, after which an interface is formed in the console window. For more information on calculating the size of elements, see [Measure and Visual](https://github.com/Ahatornn/clforms/wiki/Measure-and-Visual).  
+Having finished with the drawing, the kernel tries to display the input carriage in the focused element, if it is implemented `ICursorAdmit`.
