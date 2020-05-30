@@ -79,3 +79,24 @@ At the end, the `Start` method is called with a single parameter of the` Window`
 ```C#
 .Start(new MainWindow());
 ```
+После запуска программы и указания главного окна, вы всегда можете получить к нему доступ через `Application`
+```C#
+var wnd = Application.MainWindow;
+```
+
+### Life cycle
+Launch the application starts processing the event queue of the `IEventLoop` object. This handler cyclically processes the queue until the main window is closed. Its task is to extract the event from the queue and execute it. After that, check if a key has been pressed in the console window and calls the keypress handler.  
+![life cycle of keyboard processing](https://github.com/Ahatornn/clforms/blob/master/Images/lifecycle01.png)  
+It is checked. if the `CTRL+SHIFT+R` combination has been pressed, the application terminates. If any other key is pressed, then it is passed to the window handler.  
+The window checks if the `CTRL+F4` combination has been pressed, then the current window closes. If this is the main window of the program, then application finish.
+> You can terminate the program at any time by calling the method below
+>```C#
+>Application.Terminate();
+>```  
+Next, the combination `ALT+F1` is checked, which puts the input focus on the main menu of the window. If the menu is already in focus and the user presses `ESCAPE` then the active menu window closes or it is itself if there are no active menu windows.  
+If the menu is still not open, then the pressed key is passed to it to search for and call the item suitable for the key combination. If this is not found, then the status bar button associated with the key combination is searched and called up.  
+>If you have a menu item and a status bar button with the same hotkey combination then the menu item will always be called, because its handler is higher than that of the status bar.  
+
+If all of the above does not happen, then press `TAB` or` SHIFT+TAB` to change the component with the focus of the input, or if any other key is pressed, it is transferred to the focused component.
+
+
