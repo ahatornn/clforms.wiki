@@ -1,0 +1,1 @@
+Specifies constants that define foreground and background colors for the pseudographics interface
