@@ -1,7 +1,7 @@
 * [Home](https://github.com/Ahatornn/clforms/wiki)
 * [How it works?](https://github.com/Ahatornn/clforms/wiki/How-it-works)
 * [Basic concepts](https://github.com/Ahatornn/clforms/wiki/Basic-concepts)
-  * [Measure and visual](https://github.com/Ahatornn/clforms/wiki/Measure-and-Visual)
+  * [Measure and Arrange](https://github.com/Ahatornn/clforms/wiki/Measure-and-Arrange)
   * [Render](https://github.com/Ahatornn/clforms/wiki/Render)
   * [Common elements](https://github.com/Ahatornn/clforms/wiki/Common-elements)
     * [EventArgs](https://github.com/Ahatornn/clforms/wiki/EventArgs)
