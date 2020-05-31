@@ -1,16 +1,16 @@
-Для определения того, где будет располагаться элемент и какими размерами он обладает, существует механизм ядра, следящий за свойством `IsMeasureValid` компонентов. Как только ядром будет обнаружен хотя-бы один элемент со значением этого свойства `false`, запустится механизм переопределения позиционирования и ресайза. Механизм работает в два этапа.  
+To determine where the element will be located and what dimensions it has, there is a kernel mechanism that monitors the property of the `IsMeasureValid` component. As soon as the kernel detects at least one element with the value of this property `false`, the mechanism of redefining positioning and resize will start. The mechanism operates in two stages.  
 ### Measure
-Метод, который по заданному availableSize определяет желаемые размеры и выставляет их в `DesiredSize`. The available space that a parent element can allocate a child element.  
+A method that, given `availableSize`, determines the desired sizes and sets them to `DesiredSize`. The available space that a parent element can allocate a child element.  
 ```C#
 // Updates the DesiredSize of a Control". Parent elements call this method from their own 
 // Measure(Size) implementations to form a recursive layout update
 public virtual void Measure(Size availableSize)
 ```
-Суть метода заключается в том. чтобы вызвать `Measure` у всех дочерних элементов с целью определения их желаемого размера. После этого, определить собственный размер, чтобы все дочерние элементы уместились внутри. Для определения области доступной всем дочерним элементам необходимо так же учитывать свойства `Margin` и `Padding` текущего элемента. Так же не забывайте про свойство `AutoSize`, которое в случае значения `false`, в большинстве случаев задаёт `DesiredSize` равным значением параметра `availableSize`.  
-Вызывая `Measure` базового класса `Control` задаётся значение для `DesiredSize`, а так же `IsMeasureValid` устанавливается в `true`. Однако свойство `IsVisualValid` задаётся в `false`, т.к. теперь необходимо будет перерисовать компонент.  
+The essence of the method is to call `Measure` on all children in order to determine their desired size. After that, define your own size so that all child elements fit inside. To determine the area accessible to all child elements, it is also necessary to take into account the `Margin` and` Padding` properties of the current element. Also, do not forget about the `AutoSize` property, which in the case of the value `false`, in most cases sets the `DesiredSize` equal value of the parameter` availableSize`.  
+Calling `Measure` of the base class` Control` sets the value for `DesiredSize`, and also` IsMeasureValid` is set to `true`. However, the `IsVisualValid` property is set to` false`, because Now it will be necessary to redraw the component.  
 
 ### Arrange
-Метод указывает контролу его место (x, y) и размеры прямоугольника. Все, что выйдет за эти пределы должно быть обрезано.  
+The method tells the control its location (x, y) and the size of the rectangle. Everything that goes beyond these limits must be cut off.  
 ```C#
 public virtual void Arrange(Rect finalRect, bool reduceMargin = true)
 ```
