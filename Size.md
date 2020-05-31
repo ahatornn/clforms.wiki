@@ -1,0 +1,1 @@
+Implements a structure that is used to describe the size of an object
