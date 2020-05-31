@@ -12,6 +12,8 @@ Calling `Measure` of the base class` Control` sets the value for `DesiredSize`, 
 ### Arrange
 The method tells the control its location (x, y) and the size of the rectangle. Everything that goes beyond these limits must be cut off.  
 ```C#
+// Positions child elements and determines a size for a Control. Parent elements call
+// this method from their Arrange(Rect) implementation to form a recursive layout update
 public virtual void Arrange(Rect finalRect, bool reduceMargin = true)
 ```
 Parameter `finalRect` defines the final size that the parent computes for the child element provided as a [Rect](https://github.com/Ahatornn/clforms/wiki/Rect) instance. Parameter `reduceMargin` indicates if should reduce margin from final rect value.  
