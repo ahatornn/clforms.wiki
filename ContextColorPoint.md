@@ -1,0 +1,1 @@
+Describes the color of the background and text
