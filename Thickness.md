@@ -1,0 +1,1 @@
+Represents information about internal fields and fields associated with a user interface (UI) element
