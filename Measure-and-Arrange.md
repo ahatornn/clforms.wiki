@@ -14,4 +14,8 @@ The method tells the control its location (x, y) and the size of the rectangle. 
 ```C#
 public virtual void Arrange(Rect finalRect, bool reduceMargin = true)
 ```
-Parameter `finalRect` defines the final size that the parent computes for the child element provided as a [Rect](https://github.com/Ahatornn/clforms/wiki/Rect) instance. Parameter `reduceMargin` indicates if should reduce margin from final rect value.
+Parameter `finalRect` defines the final size that the parent computes for the child element provided as a [Rect](https://github.com/Ahatornn/clforms/wiki/Rect) instance. Parameter `reduceMargin` indicates if should reduce margin from final rect value.  
+> Если у вас есть свойство, изменение значения которого может повлиять на положение или размер контрола, не забудьте установить `IsMeasureValid` в `false`.
+> ```C#
+>InvalidateMeasure();
+>```
