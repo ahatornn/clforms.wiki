@@ -9,6 +9,8 @@
     * [Point](https://github.com/Ahatornn/clforms/wiki/Point)
     * [Size](https://github.com/Ahatornn/clforms/wiki/Size)
     * [IPaintContext](https://github.com/Ahatornn/clforms/wiki/IPaintContext)
+    * [IDrawingContext](https://github.com/Ahatornn/clforms/wiki/IDrawingContext)
+    * [IGraphicsDevice](https://github.com/Ahatornn/clforms/wiki/IGraphicsDevice)
     * [Color](https://github.com/Ahatornn/clforms/wiki/Color)
     * [ContextColorPoint](https://github.com/Ahatornn/clforms/wiki/ContextColorPoint)
 * [Controls](https://github.com/Ahatornn/clforms/wiki/Controls)
