@@ -1,1 +1,0 @@
-Measure and Visual template
