@@ -20,5 +20,5 @@ KeyInfo | ConsoleKeyInfo | Key pressed
 Custom rendering event options  
 Property | Type | Description
 --- | --- | ---
-Rect | Rect | Gets rectangular drawing context area
-Context | IPaintContext | Gets custom drawing context
+Rect | [Rect](https://github.com/Ahatornn/clforms/wiki/Rect) | Gets rectangular drawing context area
+Context | [IPaintContext](https://github.com/Ahatornn/clforms/wiki/IPaintContext) | Gets custom drawing context
