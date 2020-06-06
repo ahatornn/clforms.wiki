@@ -1,9 +1,9 @@
-Для формирования конечного псевдографического интерфейса, библиотека использует несколько этапов. Первое, это подготовка конечного изображения в контексте рисования компонента. Для этих целей используется метод `OnRender`  
+To form the final pseudographic interface, the library uses several stages. First, preparing the final image in the context of drawing the component. The `OnRender` method is used for these purposes.  
 ```C#
 /// Filling a pseudographics drawing context
 protected virtual void OnRender(IDrawingContext context)
 ```
-Суть этого метода заключается в том, чтобы воспользоваться объектом [IDrawingContext](https://github.com/Ahatornn/clforms/wiki/IDrawingContext) для описание инструкций рисования. Все графические элементы могут переопределить этот метод по своему усмотрению. Более подробно рассмотрим работу этого метода на примере компонента [ProgressBar](https://github.com/Ahatornn/clforms/wiki/ProgressBar)  
+The essence of this method is to use the [IDrawingContext](https://github.com/Ahatornn/clforms/wiki/IDrawingContext) object to describe drawing instructions. All graphic elements can override this method as they wish. Let's take a closer look at the operation of this method using the example of the [ProgressBar](https://github.com/Ahatornn/clforms/wiki/ProgressBar) component   
 ```C#
 /// <inheritdoc cref="Control.OnRender"/>
 1. protected override void OnRender(IDrawingContext context)
@@ -46,29 +46,29 @@ protected virtual void OnRender(IDrawingContext context)
 36.    }
 37. }
 ```  
-3: Вызов метода `OnRender` базового класса, который заполняет всю прямоугольную область контекста рисования текущим цветом фона и шрифта компонента.  Вы можете самостоятельно сделать это, используя код, показанный ниже
+3: Calling the `OnRender` method of the base class, which fills the entire rectangular area of the drawing context with the current background color and component font. You can do it yourself using the code shown below
 ```C#
 context.Release(Background, Foreground, '\0');
 ```
-4: Вычисление прямоугольной области рисования, с учётом заданных отступов.  
-5: Если получившееся область слишком мала, то подготовка закончена и метод завершается, т.к. на экране ничего не будет показано.  
-9: Вычисляется размер левой части компонента, отображающая текущее значение изменяемой величины.  
-10: Цикл, рисующий каждую строку составляющую высоту клиентской части компонента.  
-12: Устанавливается курсор в начало прорисовываемой строки.  
-13: Формируется строка из пробелов, цвета `selectedForeground` и фоном `selectedBackground` длиной, вычисленной в строке 9.  
-15: Проверяется необходимость рисования текста текущего значения изменяемой величины.  
-17: Вычисляется отображаемый текст в виде значения или процента.  
-21: Рассчитывается отступ слева для печати текста значения изменяемой величины для того чтобы текст был по центру горизонтали.  
-22: Рассчитывается отступ сверху для печати текста значения изменяемой величины для того чтобы текст был по центру вертикали.  
-23: Устанавливается курсор в начало печати текста значения изменяемой величины.  
-24: Вычисляется необходимость печати текста в 2 этапа, если текст пересекает границу фона текущего значения изменяемой величины.  
-26: Формируется первая часть строки.  
-27: Проверяется необходимость печати второй части текста, если он попал на границу перехода фона.  
-29: Формируется вторая часть строки.  
-34. Если весь текст умещался без границы перехода фона, формируется текст текущего значения изменяемой величины целиком.  
-> Важно помнить, что все инструкции, которые вы задаёте в методе `OnRender` не приводят к мгновенному отображению на экране консольного окна  
+4: Calculation of a rectangular drawing area, taking into account the specified padding.  
+5: If the resulting area is too small, then the preparation is completed and the method ends, because nothing will be displayed on the screen.  
+9: The size of the left side of the component is calculated, which displays the current value of the ProgressBar.  
+10: A cycle that draws each line that represents the height of the client part of the component.  
+12: Set the cursor to the beginning draw lines.  
+13: A string is formed of spaces, the color `selectedForeground` and the background` selectedBackground` with the length calculated in line 9.  
+15: The necessity of drawing the text of the current value of the ProgressBar is checked.  
+17: The displayed text is calculated as a value or percentage.  
+21: The indent on the left is calculated to print the text of the ProgressBar value so that the text is centered horizontally.  
+22: The indentation from the top is calculated to print the text of the ProgressBar value so that the text is centered vertically.  
+23: The cursor is positioned at the beginning of printing the text of the ProgressBar value.  
+24: The necessity of printing the text in 2 stages is calculated if the text crosses the background border of the current ProgressBar value.  
+26: The first part of the line is formed.  
+27: Checks whether the second part of the text is printed if it falls on the border of the background transition.  
+29: The second part of the line is formed.  
+34. If all the text fit without the border of the background transition, the text of the current ProgressBar value is formed in its entirety.  
+> It is important to remember that all the instructions that you specify in the `OnRender` method do not immediately display the console window on the screen.  
 
-В какой момент времени вызывается метод `OnRender`? Если посмотреть на описание [жизненного цикла](https://github.com/Ahatornn/clforms/wiki/How-it-works#life-cycle), то видно, что это происходит при вызове метода `DetectVisualInvalidate()` ядром clforms.  
+At what point in time is the `OnRender` method called? If you look at the description of the [life cycle](https://github.com/Ahatornn/clforms/wiki/How-it-works#life-cycle), you can see that this happens when the `DetectVisualInvalidate()` method is called by the clforms core.  
 
 
-После того, как для всех компонентов формы будет вызван `OnRender`, будет осуществлён перенос из памяти конечной картинки на консольное окно методом `TransferToScreen()` ядром clforms.
+After `OnRender` is called for all form components, the final image will be transferred from the memory to the console window using the `TransferToScreen() `method by the clforms core.
