@@ -3,6 +3,7 @@ Element | Description
 --- | --- 
 [Color](https://github.com/Ahatornn/clforms/wiki/Color) | Specifies constants that define foreground and background colors for the pseudographics interface
 [ContextColorPoint](https://github.com/Ahatornn/clforms/wiki/ContextColorPoint) | Describes the color of the background and text
+[DialogResult](https://github.com/Ahatornn/clforms/wiki/DialogResult) | Specifies identifiers to indicate the return value of a dialog box
 [IDrawingContext](https://github.com/Ahatornn/clforms/wiki/IDrawingContext) | Drawing context
 [IElementStyle](https://github.com/Ahatornn/clforms/wiki/IElementStyle) | Defines actions with an element style
 [IGraphicsDevice](https://github.com/Ahatornn/clforms/wiki/IGraphicsDevice) | Defines the value of T at a drawing context point
