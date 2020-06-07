@@ -39,10 +39,10 @@ Parent | [ContentControl](https://github.com/Ahatornn/clforms/wiki/ContentContro
 TabIndex | int | Gets or sets the sequence for moving the TAB key between the controls inside the container
 TabStop | bool | Gets or sets a value indicating whether the user can focus on the given control using the TAB key
 Tag | object | Gets or sets the object that contains data about the control  
-Text | string | Gets or sets the text associated with this control
-TextAlignment | [TextAlignment](https://github.com/Ahatornn/clforms/wiki/TextAlignment) | Gets or sets the horizontal alignment of the contents of the text  
+**Text** | string | Gets or sets the text associated with this control
+**TextAlignment** | [TextAlignment](https://github.com/Ahatornn/clforms/wiki/TextAlignment) | Gets or sets the horizontal alignment of the contents of the text  
 Width | int? | Gets or sets the width of the control
-WordWrap | bool | Indicates whether a multiline text box control automatically wraps words to the beginning of the next line when necessary
+**WordWrap** | bool | Indicates whether a multiline text box control automatically wraps words to the beginning of the next line when necessary
 
 ### Methods
 Syntax | Description
@@ -63,8 +63,7 @@ Event | Description
 --- | --- 
 OnAutoSizeChanged | Occurs when the value of the AutoSize property changes
 OnBackgroundChanged | Occurs when the value of the Background property changes
-OnClick | Occurs when the ButtonBase control is clicked
-OnClick | Occurs when the ButtonBase control is clicked
+**OnClick** | Occurs when the ButtonBase control is clicked
 OnDisabledBackgroundChanged | Occurs when the value of the DisabledBackground property changes
 OnDisabledChanged | Occurs when the value of the IsDisabled property changes
 OnDisabledForegroundChanged | Occurs when the value of the DisabledForeground property changes
@@ -81,10 +80,7 @@ OnParentChanged | Occurs when the value of the Parent property changes
 OnTabIndexChanged | Occurs when a property value of TabIndex changes
 OnTabStopChanged | Occurs when a property value of TabStop changes
 OnTagChanged | Occurs when the value of the Tag property changes
-OnTextAlignmentChanged | Occurs when the value of the TextAlignment property changes
-OnTextAlignmentChanged | Occurs when the value of the TextAlignment property changes
-OnTextChanged | Occurs when the value of the Text property changes
-OnTextChanged | Occurs when the value of the Text property changes
+**OnTextAlignmentChanged** | Occurs when the value of the TextAlignment property changes
+**OnTextChanged** | Occurs when the value of the Text property changes
 OnWidthChanged | Occurs when the value of the Width property changes
-OnWordWrapChanged | Occurs when the value of the WordWrap property changes
-OnWordWrapChanged | Occurs when the value of the WordWrap property changes
+**OnWordWrapChanged** | Occurs when the value of the WordWrap property changes
