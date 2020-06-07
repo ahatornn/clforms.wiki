@@ -77,7 +77,4 @@ OnParentChanged | Occurs when the value of the Parent property changes
 OnTabIndexChanged | Occurs when a property value of TabIndex changes
 OnTabStopChanged | Occurs when a property value of TabStop changes
 OnTagChanged | Occurs when the value of the Tag property changes
-OnTextAlignmentChanged | Occurs when the value of the TextAlignment property changes
-OnTextChanged | Occurs when the value of the Text property changes
 OnWidthChanged | Occurs when the value of the Width property changes
-OnWordWrapChanged | Occurs when the value of the WordWrap property changes
