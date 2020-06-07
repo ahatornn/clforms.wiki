@@ -19,3 +19,4 @@
 * [EventArgs](https://github.com/Ahatornn/clforms/wiki/EventArgs)
 * [Controls](https://github.com/Ahatornn/clforms/wiki/Controls)
     * [Button](https://github.com/Ahatornn/clforms/wiki/Button)
+    * [Canvas](https://github.com/Ahatornn/clforms/wiki/Canvas)
