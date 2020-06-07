@@ -35,7 +35,7 @@ Syntax | Description
 --- | --- 
 AddContent([Control](https://github.com/Ahatornn/clforms/wiki/Control) content) | Adds the specified control to the control collection
 Arrange([Rect](https://github.com/Ahatornn/clforms/wiki/Rect)) | Positions child elements and determines a size for a `Control`. Parent elements call this method from their `Arrange(Rect)` implementation to form a recursive layout update
-**GetDock(Control)** | Get of the Dock value for a specified control
+**GetDock([Control](https://github.com/Ahatornn/clforms/wiki/Control))** | Get of the Dock value for a specified control
 InvalidateMeasure() | Invalidates the measurement state (layout) for the element
 InvalidateVisual() | Invalidates the rendering of the element, and forces a complete new layout pass. OnRender([IDrawingContext](https://github.com/Ahatornn/clforms/wiki/IDrawingContext)) is called after the layout cycle is completed
 Measure([Size](https://github.com/Ahatornn/clforms/wiki/Size)) | Updates `DesiredSize` of a `Control`. Parent elements call this method from their own `Measure(Size)` implementations to form a recursive layout update
@@ -43,5 +43,19 @@ OnRender([IDrawingContext](https://github.com/Ahatornn/clforms/wiki/IDrawingCont
 ParentWindow() | Gets the form the control is in
 RemoveAllContent() | Removes all items from the control collection
 RemoveContent([Control](https://github.com/Ahatornn/clforms/wiki/Control)) | Remove the specified control to the control collection
-**SetDock(Control, Dock)** | Set of the Dock value for a specified control
+**SetDock([Control](https://github.com/Ahatornn/clforms/wiki/Control), Dock)** | Set of the Dock value for a specified control
 SetStyle(Action<Control>) | Defines actions with an element style
+
+### Events
+Event | Description
+--- | --- 
+OnAutoSizeChanged | Occurs when the value of the AutoSize property changes
+OnBackgroundChanged | Occurs when the value of the Background property changes
+OnForegroundChanged | Occurs when the value of the Foreground property changes
+OnHeightChanged | Occurs when the value of the Height property changes
+**OnLastChildFillChanged** | Occurs when the value of the LastChildFill property changes
+OnMarginChanged | Occurs when the value of the Margin property changes
+OnPaddingChanged | Occurs when the value of the Padding property changes
+OnParentChanged | Occurs when the value of the Parent property changes
+OnTagChanged | Occurs when the value of the Tag property changes
+OnWidthChanged | Occurs when the value of the Width property changes
