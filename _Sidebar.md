@@ -7,6 +7,7 @@
     * [Color](https://github.com/Ahatornn/clforms/wiki/Color)
     * [ContextColorPoint](https://github.com/Ahatornn/clforms/wiki/ContextColorPoint)
     * [IDrawingContext](https://github.com/Ahatornn/clforms/wiki/IDrawingContext)
+    * [IElementStyle](https://github.com/Ahatornn/clforms/wiki/IElementStyle)
     * [IGraphicsDevice](https://github.com/Ahatornn/clforms/wiki/IGraphicsDevice)
     * [IPaintContext](https://github.com/Ahatornn/clforms/wiki/IPaintContext)
     * [Point](https://github.com/Ahatornn/clforms/wiki/Point)
