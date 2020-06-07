@@ -13,6 +13,7 @@
     * [Point](https://github.com/Ahatornn/clforms/wiki/Point)
     * [Rect](https://github.com/Ahatornn/clforms/wiki/Rect)
     * [Size](https://github.com/Ahatornn/clforms/wiki/Size)
+    * [Thickness](https://github.com/Ahatornn/clforms/wiki/Thickness)
 * [EventArgs](https://github.com/Ahatornn/clforms/wiki/EventArgs)
 * [Controls](https://github.com/Ahatornn/clforms/wiki/Controls)
     * [Button](https://github.com/Ahatornn/clforms/wiki/Button)
