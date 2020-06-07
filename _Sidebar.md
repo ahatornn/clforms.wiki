@@ -14,3 +14,4 @@
     * [Size](https://github.com/Ahatornn/clforms/wiki/Size)
 * [EventArgs](https://github.com/Ahatornn/clforms/wiki/EventArgs)
 * [Controls](https://github.com/Ahatornn/clforms/wiki/Controls)
+    * [Button](https://github.com/Ahatornn/clforms/wiki/Button)
