@@ -10,3 +10,4 @@ Element | Description
 [Point](https://github.com/Ahatornn/clforms/wiki/Point) | Describes the location of an element
 [Rect](https://github.com/Ahatornn/clforms/wiki/Rect) | Describes the width, height, and location of a rectangular area
 [Size](https://github.com/Ahatornn/clforms/wiki/Size) | Implements a structure that is used to describe the size of an object
+[Thickness](https://github.com/Ahatornn/clforms/wiki/Thickness) | Represents information about internal fields and fields associated with a user interface (UI) element
