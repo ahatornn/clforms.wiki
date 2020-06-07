@@ -22,3 +22,4 @@
     * [Button](https://github.com/Ahatornn/clforms/wiki/Button)
     * [Canvas](https://github.com/Ahatornn/clforms/wiki/Canvas)
     * [CheckBox](https://github.com/Ahatornn/clforms/wiki/CheckBox)
+    * [DockPanel](https://github.com/Ahatornn/clforms/wiki/DockPanel)
