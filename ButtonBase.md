@@ -16,4 +16,4 @@ Name | Type | Description
 --- | --- | --- 
 Text | string | Gets or sets the text associated with this control
 WordWrap | bool | Indicates whether a multiline text box control automatically wraps words to the beginning of the next line when necessary
-TextAlignment | TextAlignment | Gets or sets the horizontal alignment of the contents of the text
+TextAlignment | [TextAlignment](https://github.com/Ahatornn/clforms/wiki/TextAlignment) | Gets or sets the horizontal alignment of the contents of the text
