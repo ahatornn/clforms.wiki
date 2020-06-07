@@ -8,6 +8,7 @@
     * [Color](https://github.com/Ahatornn/clforms/wiki/Color)
     * [ContextColorPoint](https://github.com/Ahatornn/clforms/wiki/ContextColorPoint)
     * [DialogResult](https://github.com/Ahatornn/clforms/wiki/DialogResult)
+    * [Dock](https://github.com/Ahatornn/clforms/wiki/Dock)
     * [IDrawingContext](https://github.com/Ahatornn/clforms/wiki/IDrawingContext)
     * [IElementStyle](https://github.com/Ahatornn/clforms/wiki/IElementStyle)
     * [IGraphicsDevice](https://github.com/Ahatornn/clforms/wiki/IGraphicsDevice)
