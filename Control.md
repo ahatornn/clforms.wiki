@@ -3,6 +3,8 @@ This is the base class for kernel level implementations that are based on the Co
 ```C#
 public abstract class Control: IElementStyle<Control>, IDisposable
 ```
+Derived [IElementStyle](https://github.com/Ahatornn/clforms/wiki/IElementStyle)\<Control\>, IDisposable
+
 ### Constructors
 Syntax | Description
 --- | --- 
