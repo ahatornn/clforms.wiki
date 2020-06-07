@@ -20,7 +20,7 @@ Background | [Color](https://github.com/Ahatornn/clforms/wiki/Color) | Gets or s
 BackgroundIsTransparent | bool | Gets a value indicating whether the Background has `Color.NotSet`
 Bounds | [Rect](https://github.com/Ahatornn/clforms/wiki/Rect) | Gets the size and location of the control including its nonclient elements, in points, relative to the parent control
 DesiredSize | [Size](https://github.com/Ahatornn/clforms/wiki/Size) | Gets the size that this element computed during the measure pass of the layout process
-DialogResult | DialogResult | Gets or sets a value that is returned to the parent form when the button is clicked
+**DialogResult** | DialogResult | Gets or sets a value that is returned to the parent form when the button is clicked
 DisabledBackground | [Color](https://github.com/Ahatornn/clforms/wiki/Color) | Gets or sets a value to display of background when the control is disabled
 DisabledForeground | [Color](https://github.com/Ahatornn/clforms/wiki/Color) | Gets or sets a value to display of text color when the control is disabled
 DrawingContext | [IDrawingContext](https://github.com/Ahatornn/clforms/wiki/IDrawingContext) | Gets a value of the drawing context
@@ -66,7 +66,7 @@ Event | Description
 OnAutoSizeChanged | Occurs when the value of the AutoSize property changes
 OnBackgroundChanged | Occurs when the value of the Background property changes
 OnClick | Occurs when the ButtonBase control is clicked
-OnDialogResultChanged | Occurs when the value of the DialogResult property changes
+**OnDialogResultChanged** | Occurs when the value of the DialogResult property changes
 OnDisabledBackgroundChanged | Occurs when the value of the DisabledBackground property changes
 OnDisabledChanged | Occurs when the value of the IsDisabled property changes
 OnDisabledForegroundChanged | Occurs when the value of the DisabledForeground property changes
