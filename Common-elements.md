@@ -1,6 +1,7 @@
 ### Common elements  
 Element | Description
 --- | --- 
+[CheckState](https://github.com/Ahatornn/clforms/wiki/CheckState) | Indicates the status of a control, such as a check box, that can be checked, unchecked, or set to undefined
 [Color](https://github.com/Ahatornn/clforms/wiki/Color) | Specifies constants that define foreground and background colors for the pseudographics interface
 [ContextColorPoint](https://github.com/Ahatornn/clforms/wiki/ContextColorPoint) | Describes the color of the background and text
 [DialogResult](https://github.com/Ahatornn/clforms/wiki/DialogResult) | Specifies identifiers to indicate the return value of a dialog box
