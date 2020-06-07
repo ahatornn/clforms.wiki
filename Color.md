@@ -6,20 +6,20 @@ public enum Color
 ### Values
 value | Description
 --- | --- 
-NotSet | The color not set
 Black | The color black
+Blue | The color blue
+Cyan | The color cyan
 DarkBlue | The color dark blue
-DarkGreen | The color dark green
 DarkCyan | The color dark cyan
-DarkRed | The color dark red
+DarkGray | The color black
+DarkGreen | The color dark green
 DarkMagenta | The color dark magenta
+DarkRed | The color dark red
 DarkYellow | The color dark yellow
 Gray | The color gray
-DarkGray | The color black
-Blue | The color blue
 Green | The color green
-Cyan | The color cyan
-Red | The color red
 Magenta | The color magenta
-Yellow | The color yellow
+NotSet | The color not set
+Red | The color red
 White | The color white
+Yellow | The color yellow
