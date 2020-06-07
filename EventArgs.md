@@ -22,3 +22,10 @@ Property | Type | Description
 --- | --- | ---
 Rect | [Rect](https://github.com/Ahatornn/clforms/wiki/Rect) | Gets rectangular drawing context area
 Context | [IPaintContext](https://github.com/Ahatornn/clforms/wiki/IPaintContext) | Gets custom drawing context
+
+### PropertyChangedEventArgs\<T\>
+Contains property change event data
+Property | Type | Description
+--- | --- | ---
+OldValue | T | Previous property value
+NewValue | T | New property value
