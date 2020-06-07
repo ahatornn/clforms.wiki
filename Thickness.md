@@ -26,4 +26,10 @@ Right | int | Gets or sets the value of the inner margins for the right edge
 Top | int | Gets or sets the value of the inner margins for the top edge
 Horizontal | int | Gets the merged internal margins for the right and left edges
 Vertical | int | Gets the merged internal margins for the top and bottom edges
-Size | [Size](https://github.com/Ahatornn/clforms/wiki/Size) | Returns information in the form [Size](https://github.com/Ahatornn/clforms/wiki/Size)
+Size | [Size](https://github.com/Ahatornn/clforms/wiki/Size) | Returns information in the form [Size](https://github.com/Ahatornn/clforms/wiki/Size)  
+
+### Methods
+Syntax | Description
+--- | --- 
+Add(Thickness p1, Thickness p2) | Calculates the sum of two given Thickness values
+Subtract(Thickness p1, Thickness p2) | Subtracts one specified value of type Thickness from another
