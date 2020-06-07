@@ -15,4 +15,9 @@ Button(string text) | Initialize a new instance Button
 ### Properties
 Name | Type | Description
 --- | --- | --- 
-DialogResult | DialogResult | Gets or sets a value that is returned to the parent form when the button is clicked
+DialogResult | DialogResult | Gets or sets a value that is returned to the parent form when the button is clicked  
+
+### Events
+Event | Description
+--- | --- 
+OnDialogResultChanged | Occurs when the value of the DialogResult property changes
