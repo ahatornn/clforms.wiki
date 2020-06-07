@@ -47,3 +47,47 @@ TextAlignment | [TextAlignment](https://github.com/Ahatornn/clforms/wiki/TextAli
 **ThreeState** | bool | Gets or sets a value indicating whether the CheckBox will allow three check states rather than two
 Width | int? | Gets or sets the width of the control
 WordWrap | bool | Indicates whether a multiline text box control automatically wraps words to the beginning of the next line when necessary
+
+### Methods
+Syntax | Description
+--- | --- 
+Arrange([Rect](https://github.com/Ahatornn/clforms/wiki/Rect)) | Positions child elements and determines a size for a `Control`. Parent elements call this method from their `Arrange(Rect)` implementation to form a recursive layout update
+CanFocus() | Indicates whether component focus can be set
+InputAction(ConsoleKeyInfo) | Handles a keystroke
+InvalidateMeasure() | Invalidates the measurement state (layout) for the element
+InvalidateVisual() | Invalidates the rendering of the element, and forces a complete new layout pass. OnRender([IDrawingContext](https://github.com/Ahatornn/clforms/wiki/IDrawingContext)) is called after the layout cycle is completed
+Measure([Size](https://github.com/Ahatornn/clforms/wiki/Size)) | Updates `DesiredSize` of a `Control`. Parent elements call this method from their own `Measure(Size)` implementations to form a recursive layout update
+OnRender([IDrawingContext](https://github.com/Ahatornn/clforms/wiki/IDrawingContext)) | Filling a pseudographics drawing context
+ParentWindow() | Gets the form the control is in
+SetFocus() | Sets input focus to current item
+SetStyle(Action<Control>) | Defines actions with an element style
+
+### Events
+Event | Description
+--- | --- 
+OnAutoSizeChanged | Occurs when the value of the AutoSize property changes
+OnBackgroundChanged | Occurs when the value of the Background property changes
+**OnCheckStateChanged** | Occurs when the value of the CheckState property changes
+**OnCheckedChanged** | Occurs when the value of the Checked property changes
+OnClick | Occurs when the ButtonBase control is clicked
+OnDisabledBackgroundChanged | Occurs when the value of the DisabledBackground property changes
+OnDisabledChanged | Occurs when the value of the IsDisabled property changes
+OnDisabledForegroundChanged | Occurs when the value of the DisabledForeground property changes
+OnEnter | Input focus event
+OnFocusBackgroundChanged | Occurs when the value of the FocusBackground property changes
+OnFocusChanged | Occurs when the value of the IsFocus property changes
+OnFocusForegroundChanged | Occurs when the value of the FocusForeground property changes
+OnForegroundChanged | Occurs when the value of the Foreground property changes
+OnHeightChanged | Occurs when the value of the Height property changes
+OnLeave | Input focus loss event
+OnMarginChanged | Occurs when the value of the Margin property changes
+OnPaddingChanged | Occurs when the value of the Padding property changes
+OnParentChanged | Occurs when the value of the Parent property changes
+OnTabIndexChanged | Occurs when a property value of TabIndex changes
+OnTabStopChanged | Occurs when a property value of TabStop changes
+OnTagChanged | Occurs when the value of the Tag property changes
+OnTextAlignmentChanged | Occurs when the value of the TextAlignment property changes
+OnTextChanged | Occurs when the value of the Text property changes
+**OnThreeStateChanged** | Occurs when the value of the ThreeState property changes
+OnWidthChanged | Occurs when the value of the Width property changes
+OnWordWrapChanged | Occurs when the value of the WordWrap property changes
