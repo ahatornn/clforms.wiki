@@ -20,4 +20,5 @@ Bounds | [Rect](https://github.com/Ahatornn/clforms/wiki/Rect) | Gets the size a
 DrawingContext | [IDrawingContext](https://github.com/Ahatornn/clforms/wiki/IDrawingContext) | Gets a value of the drawing context
 BackgroundIsTransparent | bool | Gets a value indicating whether the Background has `Color.NotSet`
 ForegroundIsTransparent | bool | Gets a value indicating whether the Foreground has `Color.NotSet`
-Parent | ContentControl | Gets or sets the parent container of the control
+Parent | [ContentControl](https://github.com/Ahatornn/clforms/wiki/ContentControl) | Gets or sets the parent container of the control
+Padding | Thickness | Gets or sets a Thickness value that describes the amount of space between a control and its child element
