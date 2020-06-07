@@ -4,6 +4,7 @@
   * [Measure and Arrange](https://github.com/Ahatornn/clforms/wiki/Measure-and-Arrange)
   * [Render](https://github.com/Ahatornn/clforms/wiki/Render)
   * [Common elements](https://github.com/Ahatornn/clforms/wiki/Common-elements)
+    * [CheckState](https://github.com/Ahatornn/clforms/wiki/CheckState)
     * [Color](https://github.com/Ahatornn/clforms/wiki/Color)
     * [ContextColorPoint](https://github.com/Ahatornn/clforms/wiki/ContextColorPoint)
     * [DialogResult](https://github.com/Ahatornn/clforms/wiki/DialogResult)
