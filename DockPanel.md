@@ -6,6 +6,11 @@ public class DockPanel: MultipleContentControl, IElementStyle<DockPanel>
 Inheritance [Control](https://github.com/Ahatornn/clforms/wiki/Control) -> [ContentControl](https://github.com/Ahatornn/clforms/wiki/ContentControl) -> [MultipleContentControl](https://github.com/Ahatornn/clforms/wiki/MultipleContentControl) -> DockPanel  
 Derived [IElementStyle](https://github.com/Ahatornn/clforms/wiki/IElementStyle)\<DockPanel\>  
 
+### Constructors
+Syntax | Description
+--- | --- 
+DockPanel() | Initialize a new DockPanel instance
+
 ### Properties
 Name | Type | Description
 --- | --- | --- 
