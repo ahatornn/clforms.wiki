@@ -5,3 +5,38 @@ public class Grid: MultipleContentControl, IElementStyle<Grid>
 ```
 Inheritance [Control](https://github.com/Ahatornn/clforms/wiki/Control) -> [ContentControl](https://github.com/Ahatornn/clforms/wiki/ContentControl) -> [MultipleContentControl](https://github.com/Ahatornn/clforms/wiki/MultipleContentControl) -> Grid  
 Derived [IElementStyle](https://github.com/Ahatornn/clforms/wiki/IElementStyle)\<Grid\>  
+
+### Constructors
+Syntax | Description
+--- | --- 
+Grid() | Initialize a new Grid instance
+
+### Properties
+Name | Type | Description
+--- | --- | --- 
+AutoSize | bool | Gets or sets a value indicating whether the control is resized in accordance with its contents
+Background | [Color](https://github.com/Ahatornn/clforms/wiki/Color) | Gets or sets a brush that describes the background of a control
+BackgroundIsTransparent | bool | Gets a value indicating whether the Background has `Color.NotSet`
+**BorderChars** | GridBorderChars | Gets or sets a value of border chars
+**BorderColor** | [Color](https://github.com/Ahatornn/clforms/wiki/Color) | Gets or sets a value of the grid border
+Bounds | [Rect](https://github.com/Ahatornn/clforms/wiki/Rect) | Gets the size and location of the control including its nonclient elements, in points, relative to the parent control
+**ColumnCount** | int | Get of the column count
+**ColumnDefinitions** | GridColumnDefinitionCollection | Gets a GridColumnDefinitionCollection defined on this instance of Grid
+ContentCount | int | Gets the number of elements contained in the current control
+DesiredSize | [Size](https://github.com/Ahatornn/clforms/wiki/Size) | Gets the size that this element computed during the measure pass of the layout process
+DrawingContext | [IDrawingContext](https://github.com/Ahatornn/clforms/wiki/IDrawingContext) | Gets a value of the drawing context
+Foreground | [Color](https://github.com/Ahatornn/clforms/wiki/Color) | Gets or sets a brush that describes the text of a control
+ForegroundIsTransparent | bool | Gets a value indicating whether the Foreground has `Color.NotSet`
+Height | int? | Gets or sets the height of the control
+Id | long | Gets a value of the control's identifier
+IsMeasureValid | bool | Gets a value indicating whether component sizing was performed
+IsVisualValid | bool | Gets a value indicating whether the component is being re-rendered
+Location | [Point](https://github.com/Ahatornn/clforms/wiki/Point) | Gets or sets the coordinates of the upper-left corner of the control relative to the upper-left corner of its container
+Margin | [Thickness](https://github.com/Ahatornn/clforms/wiki/Thickness) | Gets or sets the outer margin of an element
+Padding | [Thickness](https://github.com/Ahatornn/clforms/wiki/Thickness) | Gets or sets a [Thickness](https://github.com/Ahatornn/clforms/wiki/Thickness) value that describes the amount of space between a control and its child element
+Parent | [ContentControl](https://github.com/Ahatornn/clforms/wiki/ContentControl) | Gets or sets the parent container of the control
+**RowCount** | int | Get of the row count
+**RowDefinitions** | GridRowDefinitionCollection | Gets a GridRowDefinitionCollection defined on this instance of Grid
+**ShowGridLine** | bool | Gets or sets a value that indicates whether grid lines are visible within this Grid
+Tag | object | Gets or sets the object that contains data about the control  
+Width | int? | Gets or sets the width of the control
