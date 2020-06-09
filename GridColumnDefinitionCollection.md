@@ -1,6 +1,6 @@
 ### GridColumnDefinitionCollection
-Collection of ColumnDefinition
+Collection of [ColumnDefinition](https://github.com/Ahatornn/clforms/wiki/ColumnDefinition)
 ```C#
 public class GridColumnDefinitionCollection: GridLayoutDefinitionCollection<ColumnDefinition>
 ```
-Inheritance GridLayoutDefinitionCollection\<ColumnDefinition\> -> GridColumnDefinitionCollection
+Inheritance GridLayoutDefinitionCollection\<[ColumnDefinition](https://github.com/Ahatornn/clforms/wiki/ColumnDefinition)\> -> GridColumnDefinitionCollection
