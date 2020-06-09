@@ -36,7 +36,7 @@ Margin | [Thickness](https://github.com/Ahatornn/clforms/wiki/Thickness) | Gets 
 Padding | [Thickness](https://github.com/Ahatornn/clforms/wiki/Thickness) | Gets or sets a [Thickness](https://github.com/Ahatornn/clforms/wiki/Thickness) value that describes the amount of space between a control and its child element
 Parent | [ContentControl](https://github.com/Ahatornn/clforms/wiki/ContentControl) | Gets or sets the parent container of the control
 **RowCount** | int | Get of the row count
-**RowDefinitions** | GridRowDefinitionCollection | Gets a GridRowDefinitionCollection defined on this instance of Grid
+**RowDefinitions** | [GridRowDefinitionCollection](https://github.com/Ahatornn/clforms/wiki/GridRowDefinitionCollection) | Gets a [GridRowDefinitionCollection](https://github.com/Ahatornn/clforms/wiki/GridRowDefinitionCollection) defined on this instance of Grid
 **ShowGridLine** | bool | Gets or sets a value that indicates whether grid lines are visible within this Grid
 Tag | object | Gets or sets the object that contains data about the control  
 Width | int? | Gets or sets the width of the control
