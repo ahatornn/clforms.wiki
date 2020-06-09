@@ -3,7 +3,7 @@ Defines column-specific properties that apply to Grid elements
 ```C#
 public class ColumnDefinition: GridLayoutDefinition
 ```
-Inheritance GridLayoutDefinitionCollection\<ColumnDefinition\> -> GridColumnDefinitionCollection  
+Inheritance GridLayoutDefinition -> ColumnDefinition
 
 ### Constructors
 Syntax | Description
