@@ -15,4 +15,5 @@ ColumnDefinition(SizeType sizeType, int width) | Initialize a new ColumnDefiniti
 ### Properties
 Name | Type | Description
 --- | --- | --- 
+SizeType | SizeType | Gets or sets a value indicating how to resize rows or columns relative to the table containing it
 Width | int | Gets or sets the width value of the column
