@@ -10,8 +10,10 @@ Element | Description
 [IElementStyle](https://github.com/Ahatornn/clforms/wiki/IElementStyle) | Defines actions with an element style
 [IGraphicsDevice](https://github.com/Ahatornn/clforms/wiki/IGraphicsDevice) | Defines the value of T at a drawing context point
 [IPaintContext](https://github.com/Ahatornn/clforms/wiki/IPaintContext) | Custom drawing context
+[HorizontalAlignment](https://github.com/Ahatornn/clforms/wiki/HorizontalAlignment) | Indicates where an element should be displayed on the horizontal axis relative to the allocated layout slot of the parent element
 [Point](https://github.com/Ahatornn/clforms/wiki/Point) | Describes the location of an element
 [Rect](https://github.com/Ahatornn/clforms/wiki/Rect) | Describes the width, height, and location of a rectangular area
 [Size](https://github.com/Ahatornn/clforms/wiki/Size) | Implements a structure that is used to describe the size of an object
 [TextAlignment](https://github.com/Ahatornn/clforms/wiki/TextAlignment) | Specifies whether the text in the object is left-aligned, right-aligned, centered
 [Thickness](https://github.com/Ahatornn/clforms/wiki/Thickness) | Represents information about internal fields and fields associated with a user interface (UI) element
+[VerticalAlignment](https://github.com/Ahatornn/clforms/wiki/VerticalAlignment) | Describes how a child element is vertically positioned or stretched within a parent's layout slot
