@@ -21,7 +21,7 @@ BackgroundIsTransparent | bool | Gets a value indicating whether the Background 
 **BorderColor** | [Color](https://github.com/Ahatornn/clforms/wiki/Color) | Gets or sets a value of the grid border
 Bounds | [Rect](https://github.com/Ahatornn/clforms/wiki/Rect) | Gets the size and location of the control including its nonclient elements, in points, relative to the parent control
 **ColumnCount** | int | Get of the column count
-**ColumnDefinitions** | GridColumnDefinitionCollection | Gets a GridColumnDefinitionCollection defined on this instance of Grid
+**ColumnDefinitions** | [GridColumnDefinitionCollection](https://github.com/Ahatornn/clforms/wiki/GridColumnDefinitionCollection) | Gets a [GridColumnDefinitionCollection](https://github.com/Ahatornn/clforms/wiki/GridColumnDefinitionCollection) defined on this instance of Grid
 ContentCount | int | Gets the number of elements contained in the current control
 DesiredSize | [Size](https://github.com/Ahatornn/clforms/wiki/Size) | Gets the size that this element computed during the measure pass of the layout process
 DrawingContext | [IDrawingContext](https://github.com/Ahatornn/clforms/wiki/IDrawingContext) | Gets a value of the drawing context
