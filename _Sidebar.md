@@ -13,7 +13,7 @@
     * [IElementStyle](https://github.com/Ahatornn/clforms/wiki/IElementStyle)
     * [IGraphicsDevice](https://github.com/Ahatornn/clforms/wiki/IGraphicsDevice)
     * [IPaintContext](https://github.com/Ahatornn/clforms/wiki/IPaintContext)
-    * [HorizontalAlignment](https://github.com/Ahatornn/clforms/wiki/HorizontalAlignment)
+    * [HorizontAlignment](https://github.com/Ahatornn/clforms/wiki/HorizontalAlignment)
     * [Point](https://github.com/Ahatornn/clforms/wiki/Point)
     * [Rect](https://github.com/Ahatornn/clforms/wiki/Rect)
     * [Size](https://github.com/Ahatornn/clforms/wiki/Size)
