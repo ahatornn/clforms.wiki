@@ -40,3 +40,31 @@ Parent | [ContentControl](https://github.com/Ahatornn/clforms/wiki/ContentContro
 **ShowGridLine** | bool | Gets or sets a value that indicates whether grid lines are visible within this Grid
 Tag | object | Gets or sets the object that contains data about the control  
 Width | int? | Gets or sets the width of the control
+
+### Methods
+Syntax | Description
+--- | --- 
+AddContent([Control](https://github.com/Ahatornn/clforms/wiki/Control) content) | Adds the specified control to the control collection
+**AddContent([Control](https://github.com/Ahatornn/clforms/wiki/Control) content, int column, int row, int columnSpan, int rowSpan, [HorizontalAlignment](https://github.com/Ahatornn/clforms/wiki/HorizontalAlignment) horizontal, [VerticalAlignment](https://github.com/Ahatornn/clforms/wiki/VerticalAlignment) vertical)** | Adds content to a table cell
+Arrange([Rect](https://github.com/Ahatornn/clforms/wiki/Rect)) | Positions child elements and determines a size for a `Control`. Parent elements call this method from their `Arrange(Rect)` implementation to form a recursive layout update
+InvalidateMeasure() | Invalidates the measurement state (layout) for the element
+InvalidateVisual() | Invalidates the rendering of the element, and forces a complete new layout pass. OnRender([IDrawingContext](https://github.com/Ahatornn/clforms/wiki/IDrawingContext)) is called after the layout cycle is completed
+Measure([Size](https://github.com/Ahatornn/clforms/wiki/Size)) | Updates `DesiredSize` of a `Control`. Parent elements call this method from their own `Measure(Size)` implementations to form a recursive layout update
+OnRender([IDrawingContext](https://github.com/Ahatornn/clforms/wiki/IDrawingContext)) | Filling a pseudographics drawing context
+ParentWindow() | Gets the form the control is in
+**RemoveAllContent()** | Removes all items from the control collection
+RemoveContent([Control](https://github.com/Ahatornn/clforms/wiki/Control) content) | Remove the specified control to the control collection
+SetStyle(Action<Control>) | Defines actions with an element style
+
+### Events
+Event | Description
+--- | --- 
+OnAutoSizeChanged | Occurs when the value of the AutoSize property changes
+OnBackgroundChanged | Occurs when the value of the Background property changes
+OnForegroundChanged | Occurs when the value of the Foreground property changes
+OnHeightChanged | Occurs when the value of the Height property changes
+OnMarginChanged | Occurs when the value of the Margin property changes
+OnPaddingChanged | Occurs when the value of the Padding property changes
+OnParentChanged | Occurs when the value of the Parent property changes
+OnTagChanged | Occurs when the value of the Tag property changes
+OnWidthChanged | Occurs when the value of the Width property changes
