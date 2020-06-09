@@ -3,7 +3,7 @@ Defines column-specific properties that apply to Grid elements
 ```C#
 public class ColumnDefinition: GridLayoutDefinition
 ```
-Inheritance GridLayoutDefinition -> ColumnDefinition
+Inheritance [GridLayoutDefinition](https://github.com/Ahatornn/clforms/wiki/GridLayoutDefinition) -> ColumnDefinition
 
 ### Constructors
 Syntax | Description
@@ -16,4 +16,4 @@ ColumnDefinition([SizeType](https://github.com/Ahatornn/clforms/wiki/SizeType) s
 Name | Type | Description
 --- | --- | --- 
 SizeType | [SizeType](https://github.com/Ahatornn/clforms/wiki/SizeType) | Gets or sets a value indicating how to resize rows or columns relative to the table containing it
-Width | int | Gets or sets the width value of the column
+**Width** | int | Gets or sets the width value of the column
