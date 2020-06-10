@@ -28,10 +28,17 @@ IsMeasureValid | bool | Gets a value indicating whether component sizing was per
 IsVisualValid | bool | Gets a value indicating whether the component is being re-rendered
 Location | [Point](https://github.com/Ahatornn/clforms/wiki/Point) | Gets or sets the coordinates of the upper-left corner of the control relative to the upper-left corner of its container
 Margin | [Thickness](https://github.com/Ahatornn/clforms/wiki/Thickness) | Gets or sets the outer margin of an element
+**Maximum** | int | Gets or sets the maximum value of the range of the control
+**Minimum** | int | Gets or sets the minimum value of the range of the control
 Padding | [Thickness](https://github.com/Ahatornn/clforms/wiki/Thickness) | Gets or sets a [Thickness](https://github.com/Ahatornn/clforms/wiki/Thickness) value that describes the amount of space between a control and its child element
 Parent | [ContentControl](https://github.com/Ahatornn/clforms/wiki/ContentControl) | Gets or sets the parent container of the control
+**SelectedBackground** | [Color](https://github.com/Ahatornn/clforms/wiki/Color) | Gets or sets the background color of the progress indicator
+**SelectedForeground** | [Color](https://github.com/Ahatornn/clforms/wiki/Color) | Gets or sets the text color of the progress indicator
+**ShowValue** | bool | Gets or sets whether the value should be reflected inside the component
 Tag | object | Gets or sets the object that contains data about the control  
-Width | int? | Gets or sets the width of the control   
+**Value** | int | Gets or sets the current position of the progress bar
+**ValueAsPerCent** | bool | Gets or sets whether the value should be displayed inside the component as a percentage, provided that the **ShowValue** is true
+Width | int? | Gets or sets the width of the control
 
 ### Methods
 Syntax | Description
