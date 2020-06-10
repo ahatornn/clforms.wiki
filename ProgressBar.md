@@ -59,7 +59,14 @@ OnBackgroundChanged | Occurs when the value of the Background property changes
 OnForegroundChanged | Occurs when the value of the Foreground property changes
 OnHeightChanged | Occurs when the value of the Height property changes
 OnMarginChanged | Occurs when the value of the Margin property changes
+**OnMaximumChanged** | Occurs when the value of the Maximum property changes
+**OnMinimumChanged** | Occurs when the value of the Minimum property changes
 OnPaddingChanged | Occurs when the value of the Padding property changes
 OnParentChanged | Occurs when the value of the Parent property changes
+**OnSelectedBackgroundChanged** | Occurs when the value of the SelectedBackground property changes
+**OnSelectedForegroundChanged** | Occurs when the value of the SelectedForeground property changes
+**OnShowValueChanged** | Occurs when the value of the ShowValue property changes
 OnTagChanged | Occurs when the value of the Tag property changes
+**OnValueAsPerCentChanged** | Occurs when the value of the ValueAsPerCent property changes
+**OnValueChanged** | Occurs when the value of the Value property changes
 OnWidthChanged | Occurs when the value of the Width property changes
