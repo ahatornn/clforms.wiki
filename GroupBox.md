@@ -57,10 +57,15 @@ Event | Description
 --- | --- 
 OnAutoSizeChanged | Occurs when the value of the AutoSize property changes
 OnBackgroundChanged | Occurs when the value of the Background property changes
+**OnBorderCharsChanged** | Occurs when the value of the BorderChars property changes
+**OnBorderColorChanged** | Occurs when the value of the BorderColor property changes
+**OnBorderThicknessChanged** | Occurs when the value of the BorderThickness property changes
 OnForegroundChanged | Occurs when the value of the Foreground property changes
 OnHeightChanged | Occurs when the value of the Height property changes
 OnMarginChanged | Occurs when the value of the Margin property changes
 OnPaddingChanged | Occurs when the value of the Padding property changes
 OnParentChanged | Occurs when the value of the Parent property changes
 OnTagChanged | Occurs when the value of the Tag property changes
+**OnTextAlignmentChanged** | Occurs when the value of the TextAlignment property changes
+**OnTextChanged** | Occurs when the value of the Text property changes
 OnWidthChanged | Occurs when the value of the Width property changes
