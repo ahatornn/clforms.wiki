@@ -47,14 +47,26 @@ Syntax | Description
 AddContent([Control](https://github.com/Ahatornn/clforms/wiki/Control) content) | Adds the specified control to the control collection
 **AddContent([Control](https://github.com/Ahatornn/clforms/wiki/Control) content, int column, int row, int columnSpan, int rowSpan, [HorizontalAlignment](https://github.com/Ahatornn/clforms/wiki/HorizontalAlignment) horizontal, [VerticalAlignment](https://github.com/Ahatornn/clforms/wiki/VerticalAlignment) vertical)** | Adds content to a table cell
 Arrange([Rect](https://github.com/Ahatornn/clforms/wiki/Rect)) | Positions child elements and determines a size for a `Control`. Parent elements call this method from their `Arrange(Rect)` implementation to form a recursive layout update
+**GetColumn([Control](https://github.com/Ahatornn/clforms/wiki/Control) content)** | Get the column index of specified control
+**GetColumnSpan([Control](https://github.com/Ahatornn/clforms/wiki/Control) content)** | Get the column span of specified control
+**GetHorizontalAlignment([Control](https://github.com/Ahatornn/clforms/wiki/Control) content)** | Get the horizontal alignment of specified control
+**GetRow([Control](https://github.com/Ahatornn/clforms/wiki/Control) content)** | Get the row of specified control
+**GetRowSpan([Control](https://github.com/Ahatornn/clforms/wiki/Control) content)** | Get the row span of specified control
+**GetVerticalAlignment([Control](https://github.com/Ahatornn/clforms/wiki/Control) content)** | Get the vertical alignment of specified control
 InvalidateMeasure() | Invalidates the measurement state (layout) for the element
 InvalidateVisual() | Invalidates the rendering of the element, and forces a complete new layout pass. OnRender([IDrawingContext](https://github.com/Ahatornn/clforms/wiki/IDrawingContext)) is called after the layout cycle is completed
 Measure([Size](https://github.com/Ahatornn/clforms/wiki/Size)) | Updates `DesiredSize` of a `Control`. Parent elements call this method from their own `Measure(Size)` implementations to form a recursive layout update
 OnRender([IDrawingContext](https://github.com/Ahatornn/clforms/wiki/IDrawingContext)) | Filling a pseudographics drawing context
 ParentWindow() | Gets the form the control is in
-**RemoveAllContent()** | Removes all items from the control collection
+RemoveAllContent() | Removes all items from the control collection
 RemoveContent([Control](https://github.com/Ahatornn/clforms/wiki/Control) content) | Remove the specified control to the control collection
+**SetColumn([Control](https://github.com/Ahatornn/clforms/wiki/Control) content, int column)** | Set column for specified control
+**SetColumnSpan([Control](https://github.com/Ahatornn/clforms/wiki/Control) content, int columnSpan)** | Set column span for specified control
+**SetHorizontalAlignment([Control](https://github.com/Ahatornn/clforms/wiki/Control) content, [HorizontalAlignment](https://github.com/Ahatornn/clforms/wiki/HorizontalAlignment) horizontalAlignment)** | Set horizontal alignment for specified control
+**SetRow([Control](https://github.com/Ahatornn/clforms/wiki/Control) content, int row)** | Set row for specified control
+**SetRowSpan([Control](https://github.com/Ahatornn/clforms/wiki/Control) content, int rowSpan)** | Set row span for specified control
 SetStyle(Action<Control>) | Defines actions with an element style
+**SetVerticalAlignment([Control](https://github.com/Ahatornn/clforms/wiki/Control) content, [VerticalAlignment](https://github.com/Ahatornn/clforms/wiki/VerticalAlignment) verticalAlignment)** | Set vertical alignment for specified control
 
 ### Events
 Event | Description
