@@ -30,3 +30,4 @@
     * [Label](https://github.com/Ahatornn/clforms/wiki/Label)
     * [Grid](https://github.com/Ahatornn/clforms/wiki/Grid)
     * [GroupBox](https://github.com/Ahatornn/clforms/wiki/GroupBox)
+    * [Panel](https://github.com/Ahatornn/clforms/wiki/Panel)
