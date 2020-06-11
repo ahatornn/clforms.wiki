@@ -14,6 +14,7 @@
     * [IGraphicsDevice](https://github.com/Ahatornn/clforms/wiki/IGraphicsDevice)
     * [IPaintContext](https://github.com/Ahatornn/clforms/wiki/IPaintContext)
     * [HorizontAlignment](https://github.com/Ahatornn/clforms/wiki/HorizontalAlignment)
+    * [Orientation](https://github.com/Ahatornn/clforms/wiki/Orientation)
     * [Point](https://github.com/Ahatornn/clforms/wiki/Point)
     * [Rect](https://github.com/Ahatornn/clforms/wiki/Rect)
     * [Size](https://github.com/Ahatornn/clforms/wiki/Size)
