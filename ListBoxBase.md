@@ -42,7 +42,7 @@ Parent | [ContentControl](https://github.com/Ahatornn/clforms/wiki/ContentContro
 **SelectedForeground** | [Color](https://github.com/Ahatornn/clforms/wiki/Color) | Gets or sets a value to display of foreground when the item is selected
 **SelectedIndex** | int | Gets or sets the zero-based index of the currently selected item in a ListBox
 **SelectedItemBounds** | Gets the [Rect](https://github.com/Ahatornn/clforms/wiki/Rect) of selected item area
-**SelectionMode** | SelectionMode | Gets or sets the method in which items are selected in the ListBox
+**SelectionMode** | [SelectionMode](https://github.com/Ahatornn/clforms/wiki/SelectionMode) | Gets or sets the method in which items are selected in the ListBox
 TabIndex | int | Gets or sets the sequence for moving the TAB key between the controls inside the container
 TabStop | bool | Gets or sets a value indicating whether the user can focus on the given control using the TAB key
 Tag | object | Gets or sets the object that contains data about the control  
