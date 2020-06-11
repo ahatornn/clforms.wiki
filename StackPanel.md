@@ -30,6 +30,7 @@ IsMeasureValid | bool | Gets a value indicating whether component sizing was per
 IsVisualValid | bool | Gets a value indicating whether the component is being re-rendered
 Location | [Point](https://github.com/Ahatornn/clforms/wiki/Point) | Gets or sets the coordinates of the upper-left corner of the control relative to the upper-left corner of its container
 Margin | [Thickness](https://github.com/Ahatornn/clforms/wiki/Thickness) | Gets or sets the outer margin of an element
+**Orientation** | [Orientation](https://github.com/Ahatornn/clforms/wiki/Orientation) | Gets or sets a value that indicates the dimension by which child elements are stacked
 Padding | [Thickness](https://github.com/Ahatornn/clforms/wiki/Thickness) | Gets or sets a [Thickness](https://github.com/Ahatornn/clforms/wiki/Thickness) value that describes the amount of space between a control and its child element
 Parent | [ContentControl](https://github.com/Ahatornn/clforms/wiki/ContentControl) | Gets or sets the parent container of the control
 Tag | object | Gets or sets the object that contains data about the control  
@@ -57,6 +58,7 @@ OnBackgroundChanged | Occurs when the value of the Background property changes
 OnForegroundChanged | Occurs when the value of the Foreground property changes
 OnHeightChanged | Occurs when the value of the Height property changes
 OnMarginChanged | Occurs when the value of the Margin property changes
+**OnOrientationChanged** | Occurs when the value of the Orientation property changes
 OnPaddingChanged | Occurs when the value of the Padding property changes
 OnParentChanged | Occurs when the value of the Parent property changes
 OnTagChanged | Occurs when the value of the Tag property changes
