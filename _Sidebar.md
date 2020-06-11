@@ -31,6 +31,7 @@
     * [Grid](https://github.com/Ahatornn/clforms/wiki/Grid)
     * [GroupBox](https://github.com/Ahatornn/clforms/wiki/GroupBox)
     * [Label](https://github.com/Ahatornn/clforms/wiki/Label)
+    * [ListBox](https://github.com/Ahatornn/clforms/wiki/ListBox)
     * [Panel](https://github.com/Ahatornn/clforms/wiki/Panel)
     * [ProgressBar](https://github.com/Ahatornn/clforms/wiki/ProgressBar)
     * [RadioButton](https://github.com/Ahatornn/clforms/wiki/RadioButton)
