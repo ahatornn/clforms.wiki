@@ -53,7 +53,11 @@ Width | int? | Gets or sets the width of the control
 Syntax | Description
 --- | --- 
 Arrange([Rect](https://github.com/Ahatornn/clforms/wiki/Rect)) | Positions child elements and determines a size for a `Control`. Parent elements call this method from their `Arrange(Rect)` implementation to form a recursive layout update
+**BeginUpdate()** | Maintains performance while items are added to the ListBox one at a time by preventing the control from drawing until the `EndUpdate()` method is called
 CanFocus() | Indicates whether component focus can be set
+**ClearSelected()** | Unselects all items in the ListBox
+**ClearSelected(T item)** | Unselects specified item in the ListBox
+**EndUpdate()** | Resumes painting the ListBox control after painting is suspended by the `BeginUpdate()` method
 InputAction(ConsoleKeyInfo) | Handles a keystroke
 InvalidateMeasure() | Invalidates the measurement state (layout) for the element
 InvalidateVisual() | Invalidates the rendering of the element, and forces a complete new layout pass. OnRender([IDrawingContext](https://github.com/Ahatornn/clforms/wiki/IDrawingContext)) is called after the layout cycle is completed
