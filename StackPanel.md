@@ -10,4 +10,4 @@ Derived [IElementStyle](https://github.com/Ahatornn/clforms/wiki/IElementStyle)\
 Syntax | Description
 --- | --- 
 StackPanel() | Initialize a new instance StackPanel
-StackPanel(Orientation orientation) | Initialize a new instance StackPanel with value of Orientation
+StackPanel([Orientation](https://github.com/Ahatornn/clforms/wiki/Orientation) orientation) | Initialize a new instance StackPanel with value of [Orientation](https://github.com/Ahatornn/clforms/wiki/Orientation)
