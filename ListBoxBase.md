@@ -81,12 +81,19 @@ OnFocusBackgroundChanged | Occurs when the value of the FocusBackground property
 OnFocusChanged | Occurs when the value of the IsFocus property changes
 OnFocusForegroundChanged | Occurs when the value of the FocusForeground property changes
 OnForegroundChanged | Occurs when the value of the Foreground property changes
+**OnFormatStringChanged** | Occurs when the value of the FormatString property changes
 OnHeightChanged | Occurs when the value of the Height property changes
 OnLeave | Input focus loss event
 OnMarginChanged | Occurs when the value of the Margin property changes
 OnPaddingChanged | Occurs when the value of the Padding property changes
 OnParentChanged | Occurs when the value of the Parent property changes
+**OnSelectedBackgroundChanged** | Occurs when the value of the SelectedBackground property changes
+**OnSelectedForegroundChanged** | Occurs when the value of the SelectedForeground property changes
+**OnSelectedIndexChanged** | Occurs when the value of the SelectedIndex property changes
+**OnSelectedItemClick** | Occurs when the selected item is clicked
+**OnSelectionModeChanged** | Occurs when the value of the SelectionMode property changes
 OnTabIndexChanged | Occurs when a property value of TabIndex changes
 OnTabStopChanged | Occurs when a property value of TabStop changes
 OnTagChanged | Occurs when the value of the Tag property changes
+**OnTextAlignmentChanged** | Occurs when the value of the TextAlignment property changes
 OnWidthChanged | Occurs when the value of the Width property changes
