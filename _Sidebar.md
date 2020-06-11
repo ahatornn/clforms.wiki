@@ -33,3 +33,4 @@
     * [Panel](https://github.com/Ahatornn/clforms/wiki/Panel)
     * [ProgressBar](https://github.com/Ahatornn/clforms/wiki/ProgressBar)
     * [RadioButton](https://github.com/Ahatornn/clforms/wiki/RadioButton)
+    * [StackPanel](https://github.com/Ahatornn/clforms/wiki/StackPanel)
