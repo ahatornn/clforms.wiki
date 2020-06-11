@@ -3,7 +3,7 @@ Represents a collection of elements in `Elements.ListBox`
 ```C#
 public class ItemCollection<T>: ListBoxCollection<T>
 ```
-Inheritance ListBoxCollection\<T\> -> ItemCollection\<T\>
+Inheritance [ListBoxCollection\<T\>](https://github.com/Ahatornn/clforms/wiki/ListBoxCollection) -> ItemCollection\<T\>
 
 ### Constructors
 Syntax | Description
