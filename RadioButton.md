@@ -19,6 +19,7 @@ AutoSize | bool | Gets or sets a value indicating whether the control is resized
 Background | [Color](https://github.com/Ahatornn/clforms/wiki/Color) | Gets or sets a brush that describes the background of a control
 BackgroundIsTransparent | bool | Gets a value indicating whether the Background has `Color.NotSet`
 Bounds | [Rect](https://github.com/Ahatornn/clforms/wiki/Rect) | Gets the size and location of the control including its nonclient elements, in points, relative to the parent control
+**Checked** | bool | Gets or sets a value indicating whether the control is checked
 DesiredSize | [Size](https://github.com/Ahatornn/clforms/wiki/Size) | Gets the size that this element computed during the measure pass of the layout process
 DisabledBackground | [Color](https://github.com/Ahatornn/clforms/wiki/Color) | Gets or sets a value to display of background when the control is disabled
 DisabledForeground | [Color](https://github.com/Ahatornn/clforms/wiki/Color) | Gets or sets a value to display of text color when the control is disabled
@@ -64,6 +65,7 @@ Event | Description
 --- | --- 
 OnAutoSizeChanged | Occurs when the value of the AutoSize property changes
 OnBackgroundChanged | Occurs when the value of the Background property changes
+**OnCheckedChanged** | Occurs when the value of the Checked property changes
 OnClick | Occurs when the ButtonBase control is clicked
 OnDisabledBackgroundChanged | Occurs when the value of the DisabledBackground property changes
 OnDisabledChanged | Occurs when the value of the IsDisabled property changes
