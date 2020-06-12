@@ -5,7 +5,8 @@ One of the [DialogResult](https://github.com/Ahatornn/clforms/wiki/DialogResult)
 
 #### Examples
 ```C#
-var messageBoxResult = MessageBox.Show("Some caption", "Some text", MessageBoxIcon.Question, MessageBoxButtons.YesNoCancel);
+var messageBoxResult = MessageBox.Show("Some caption", "Some text", 
+           MessageBoxIcon.Question, MessageBoxButtons.YesNoCancel);
 if (messageBoxResult == DialogResult.Cancel)
 {
     // action
@@ -25,8 +26,8 @@ Name | Description
 --- | --- 
 caption | The text to display in the title bar of the message box
 message | The text to display in the message box
-messageIcon | One of the MessageBoxIcon values that specifies which icon to display in the message box
-buttons | One of the MessageBoxButtons values that specifies which buttons to display in the message box
+messageIcon | One of the [MessageBoxIcon](https://github.com/Ahatornn/clforms/wiki/MessageBoxIcon) values that specifies which icon to display in the message box
+buttons | One of the [MessageBoxButtons](https://github.com/Ahatornn/clforms/wiki/MessageBoxButtons) values that specifies which buttons to display in the message box
 
 #### Methods
 ```C#
