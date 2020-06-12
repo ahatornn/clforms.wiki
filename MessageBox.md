@@ -31,6 +31,6 @@ buttons | One of the [MessageBoxButtons](https://github.com/Ahatornn/clforms/wik
 
 #### Methods
 ```C#
+// Displays a message box in front of the specified object and with the specified text. It also contains error icon
 ShowError(string message)
 ```
-Displays a message box in front of the specified object and with the specified text. It also contains error icon
