@@ -65,5 +65,7 @@ Show(string caption, string message, MessageBoxButtons buttons)
 Show(string message, MessageBoxIcon messageIcon, MessageBoxButtons buttons)
 ```
 ```C#
+// Displays a message box in front of the specified object and with the specified caption,
+// text, icon and buttons
 Show(string caption, string message, MessageBoxIcon messageIcon, MessageBoxButtons buttons)
 ```
