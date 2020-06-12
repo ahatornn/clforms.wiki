@@ -40,3 +40,30 @@ ShowError(string message)
 // and text. It also contains error icon
 ShowError(string caption, string message)
 ```
+```C#
+// Displays a message box in front of the specified object and with the specified caption 
+// and exception
+ShowError(string caption, Exception exception)
+```
+```C#
+// Displays a message box in front of the specified object and with the specified text
+Show(string message)
+```
+```C#
+// Displays a message box in front of the specified object and with the specified caption
+// and text
+Show(string caption, string message)
+```
+```C#
+// Displays a message box in front of the specified object and with the specified caption,
+// text and buttons
+Show(string caption, string message, MessageBoxButtons buttons)
+```
+```C#
+// Displays a message box in front of the specified object and with the specified text,
+// icon and buttons
+Show(string message, MessageBoxIcon messageIcon, MessageBoxButtons buttons)
+```
+```C#
+Show(string caption, string message, MessageBoxIcon messageIcon, MessageBoxButtons buttons)
+```
