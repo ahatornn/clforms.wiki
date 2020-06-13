@@ -31,7 +31,14 @@ Margin | [Thickness](https://github.com/Ahatornn/clforms/wiki/Thickness) | Gets 
 Padding | [Thickness](https://github.com/Ahatornn/clforms/wiki/Thickness) | Gets or sets a [Thickness](https://github.com/Ahatornn/clforms/wiki/Thickness) value that describes the amount of space between a control and its child element
 Parent | [ContentControl](https://github.com/Ahatornn/clforms/wiki/ContentControl) | Gets or sets the parent container of the control
 Tag | object | Gets or sets the object that contains data about the control  
-Width | int? | Gets or sets the width of the control   
+Width | int? | Gets or sets the width of the control
+MnemonicForeground | [Color](https://github.com/Ahatornn/clforms/wiki/Color) | Gets or sets a value indicating the color of the assigned character associated with accessing the menu item
+SelectedBackground | [Color](https://github.com/Ahatornn/clforms/wiki/Color) | Gets or sets a value to display of background when the item is selected
+SelectedForeground | [Color](https://github.com/Ahatornn/clforms/wiki/Color) | Gets or sets a value to display of foreground when the item is selected
+DisabledBackground | [Color](https://github.com/Ahatornn/clforms/wiki/Color) | Gets or sets a value to display of background when the control is disabled
+DisabledForeground | [Color](https://github.com/Ahatornn/clforms/wiki/Color) | Gets or sets a value to display of foreground when the control is disabled
+IsOpened | bool | Gets a value indicating that menu is opened
+Items | MenuItemCollection | Gets a value indicating the collection of MenuItemBase objects associated with the menu
 
 ### Methods
 Syntax | Description
