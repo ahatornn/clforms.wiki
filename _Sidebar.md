@@ -38,4 +38,5 @@
     * [RadioButton](https://github.com/Ahatornn/clforms/wiki/RadioButton)
     * [StackPanel](https://github.com/Ahatornn/clforms/wiki/StackPanel)
     * [StatusBar](https://github.com/Ahatornn/clforms/wiki/StatusBar)
+    * [TextBox](https://github.com/Ahatornn/clforms/wiki/TextBox)
     * [TilePanel](https://github.com/Ahatornn/clforms/wiki/TilePanel)
