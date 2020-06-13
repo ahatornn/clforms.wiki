@@ -51,6 +51,9 @@ RemoveAllContent() | Removes all items from the control collection
 RemoveContent([Control](https://github.com/Ahatornn/clforms/wiki/Control)) | Remove the specified control to the control collection
 SetDock([Control](https://github.com/Ahatornn/clforms/wiki/Control), [Dock](https://github.com/Ahatornn/clforms/wiki/Dock)) | Set of the [Dock](https://github.com/Ahatornn/clforms/wiki/Dock) value for a specified control
 SetStyle(Action<Control>) | Defines actions with an element style
+AddLabel(string text) | Adds a label with default values and the specified text
+AddLabel(string text, [Dock](https://github.com/Ahatornn/clforms/wiki/Dock) dock) | Adds a label with default values and the specified text and the [Dock](https://github.com/Ahatornn/clforms/wiki/Dock) property value
+AddButton(string text, StatusBarShortcutKey shortcutKey, Action action) | Adds a button to the status bar panel with function key access
 
 ### Events
 Event | Description
