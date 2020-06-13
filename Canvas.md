@@ -4,7 +4,7 @@ Control for drawing some pseudographics chars
 public class Canvas: Control, IElementStyle<Canvas>
 ```
 Inheritance [Control](https://github.com/Ahatornn/clforms/wiki/Control) -> Canvas  
-Derived [IElementStyle](https://github.com/Ahatornn/clforms/wiki/IElementStyle)\<Button\>  
+Derived [IElementStyle](https://github.com/Ahatornn/clforms/wiki/IElementStyle)\<Canvas\>  
 
 ### Constructors
 Syntax | Description
