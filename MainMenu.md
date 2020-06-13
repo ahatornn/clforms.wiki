@@ -48,7 +48,6 @@ Arrange([Rect](https://github.com/Ahatornn/clforms/wiki/Rect)) | Positions child
 InvalidateMeasure() | Invalidates the measurement state (layout) for the element
 InvalidateVisual() | Invalidates the rendering of the element, and forces a complete new layout pass. 
 **FindAndClick(ConsoleKeyInfo keyInfo)** | Trying to find an item associated with the specified ConsoleKeyInfo
-OnRender([IDrawingContext](https://github.com/Ahatornn/clforms/wiki/IDrawingContext)) is called after the layout cycle is completed
 Measure([Size](https://github.com/Ahatornn/clforms/wiki/Size)) | Updates `DesiredSize` of a `Control`. Parent elements call this method from their own `Measure(Size)` implementations to form a recursive layout update
 OnRender([IDrawingContext](https://github.com/Ahatornn/clforms/wiki/IDrawingContext)) | Filling a pseudographics drawing context
 **Open()** | Manually open a MainMenu
