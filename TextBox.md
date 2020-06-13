@@ -51,6 +51,7 @@ Syntax | Description
 --- | --- 
 Arrange([Rect](https://github.com/Ahatornn/clforms/wiki/Rect)) | Positions child elements and determines a size for a `Control`. Parent elements call this method from their `Arrange(Rect)` implementation to form a recursive layout update
 CanFocus() | Indicates whether component focus can be set
+**Clear()** | Clears all the content from the text box
 InputAction(ConsoleKeyInfo) | Handles a keystroke
 InvalidateMeasure() | Invalidates the measurement state (layout) for the element
 InvalidateVisual() | Invalidates the rendering of the element, and forces a complete new layout pass. OnRender([IDrawingContext](https://github.com/Ahatornn/clforms/wiki/IDrawingContext)) is called after the layout cycle is completed
