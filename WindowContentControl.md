@@ -3,7 +3,12 @@ Represents a window control with a single piece of content of any control
 ```C#
 public abstract class WindowContentControl: SingleContentControl
 ```
-Inheritance [Control](https://github.com/Ahatornn/clforms/wiki/Control) -> [ContentControl](https://github.com/Ahatornn/clforms/wiki/ContentControl) -> [SingleContentControl](https://github.com/Ahatornn/clforms/wiki/SingleContentControl) -> WindowContentControl
+Inheritance [Control](https://github.com/Ahatornn/clforms/wiki/Control) -> [ContentControl](https://github.com/Ahatornn/clforms/wiki/ContentControl) -> [SingleContentControl](https://github.com/Ahatornn/clforms/wiki/SingleContentControl) -> WindowContentControl  
+
+> WindowContentControl allows you to iterate over its children in the following order:
+> - mainMenu
+> - content
+> - statusBar
 
 ### Properties
 Name | Type | Description
