@@ -9,7 +9,8 @@ Derived [IElementStyle](https://github.com/Ahatornn/clforms/wiki/IElementStyle)\
 ### Constructors
 Syntax | Description
 --- | --- 
-Canvas() | Initialize a new instance Canvas  
+TilePanel() | Initialize a new instance TilePanel with empty Tile property
+TilePanel(char tile) | Initialize a new instance TilePanel with specified Tile property
 
 ### Properties
 Name | Type | Description
@@ -30,7 +31,8 @@ Location | [Point](https://github.com/Ahatornn/clforms/wiki/Point) | Gets or set
 Margin | [Thickness](https://github.com/Ahatornn/clforms/wiki/Thickness) | Gets or sets the outer margin of an element
 Padding | [Thickness](https://github.com/Ahatornn/clforms/wiki/Thickness) | Gets or sets a [Thickness](https://github.com/Ahatornn/clforms/wiki/Thickness) value that describes the amount of space between a control and its child element
 Parent | [ContentControl](https://github.com/Ahatornn/clforms/wiki/ContentControl) | Gets or sets the parent container of the control
-Tag | object | Gets or sets the object that contains data about the control  
+Tag | object | Gets or sets the object that contains data about the control
+**Tile** | char | Gets or sets the tiling char
 Width | int? | Gets or sets the width of the control   
 
 ### Methods
@@ -56,4 +58,5 @@ OnPaddingChanged | Occurs when the value of the Padding property changes
 OnPaint | Occurs when the Canvas control is rendering
 OnParentChanged | Occurs when the value of the Parent property changes
 OnTagChanged | Occurs when the value of the Tag property changes
+**OnTileChanged** | Occurs when the value of the Tile property changes
 OnWidthChanged | Occurs when the value of the Width property changes
