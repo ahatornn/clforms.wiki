@@ -39,8 +39,14 @@ Width | int? | Gets or sets the width of the control
 ### Methods
 Syntax | Description
 --- | --- 
+**AddButton(string text, [StatusBarShortcutKey](https://github.com/Ahatornn/clforms/wiki/StatusBarShortcutKey) shortcutKey, Action action)** | Adds a button to the status bar panel with function key access
+**AddButton(string text, [StatusBarShortcutKey](https://github.com/Ahatornn/clforms/wiki/StatusBarShortcutKey) shortcutKey, Action action, [Dock](https://github.com/Ahatornn/clforms/wiki/Dock) dock)** | Adds a button to the status bar panel with function key access and the [Dock](https://github.com/Ahatornn/clforms/wiki/Dock) property value
 AddContent([Control](https://github.com/Ahatornn/clforms/wiki/Control) content) | Adds the specified control to the control collection
+**AddHelpButton(string text)** | Adds a help button to the status bar panel with a standard help window. Default value of the text is "Help"
+**AddLabel(string text)** | Adds a label with default values and the specified text
+**AddLabel(string text, [Dock](https://github.com/Ahatornn/clforms/wiki/Dock) dock)** | Adds a label with default values and the specified text and the [Dock](https://github.com/Ahatornn/clforms/wiki/Dock) property value
 Arrange([Rect](https://github.com/Ahatornn/clforms/wiki/Rect)) | Positions child elements and determines a size for a `Control`. Parent elements call this method from their `Arrange(Rect)` implementation to form a recursive layout update
+**FindAndClick(ConsoleKeyInfo keyInfo)** | Trying to find an item associated with the specified ConsoleKeyInfo
 GetDock([Control](https://github.com/Ahatornn/clforms/wiki/Control)) | Get of the [Dock](https://github.com/Ahatornn/clforms/wiki/Dock) value for a specified control
 InvalidateMeasure() | Invalidates the measurement state (layout) for the element
 InvalidateVisual() | Invalidates the rendering of the element, and forces a complete new layout pass. OnRender([IDrawingContext](https://github.com/Ahatornn/clforms/wiki/IDrawingContext)) is called after the layout cycle is completed
@@ -51,9 +57,6 @@ RemoveAllContent() | Removes all items from the control collection
 RemoveContent([Control](https://github.com/Ahatornn/clforms/wiki/Control)) | Remove the specified control to the control collection
 SetDock([Control](https://github.com/Ahatornn/clforms/wiki/Control), [Dock](https://github.com/Ahatornn/clforms/wiki/Dock)) | Set of the [Dock](https://github.com/Ahatornn/clforms/wiki/Dock) value for a specified control
 SetStyle(Action<Control>) | Defines actions with an element style
-AddLabel(string text) | Adds a label with default values and the specified text
-AddLabel(string text, [Dock](https://github.com/Ahatornn/clforms/wiki/Dock) dock) | Adds a label with default values and the specified text and the [Dock](https://github.com/Ahatornn/clforms/wiki/Dock) property value
-AddButton(string text, StatusBarShortcutKey shortcutKey, Action action) | Adds a button to the status bar panel with function key access
 
 ### Events
 Event | Description
