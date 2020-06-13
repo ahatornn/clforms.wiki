@@ -60,10 +60,18 @@ Event | Description
 --- | --- 
 OnAutoSizeChanged | Occurs when the value of the AutoSize property changes
 OnBackgroundChanged | Occurs when the value of the Background property changes
+**OnClose** | Occurs when the main menu collapses
+**OnDisabledBackgroundChanged** | Occurs when the value of the DisabledBackground property changes
+**OnDisabledForegroundChanged** | Occurs when the value of the DisabledForeground property changes
 OnForegroundChanged | Occurs when the value of the Foreground property changes
 OnHeightChanged | Occurs when the value of the Height property changes
 OnMarginChanged | Occurs when the value of the Margin property changes
+**OnMnemonicForegroundChanged** | Occurs when the value of the MnemonicForeground property changes
+**OnOpen** | Occurs when the main menu open
 OnPaddingChanged | Occurs when the value of the Padding property changes
 OnParentChanged | Occurs when the value of the Parent property changes
+**OnPopup** | Occurs before the main menu open sub menu
+**OnSelectedBackgroundChanged** | Occurs when the value of the SelectedBackground property changes
+**OnSelectedForegroundChanged** | Occurs when the value of the SelectedForeground property changes
 OnTagChanged | Occurs when the value of the Tag property changes
 OnWidthChanged | Occurs when the value of the Width property changes
