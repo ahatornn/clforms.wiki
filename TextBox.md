@@ -66,6 +66,8 @@ Event | Description
 --- | --- 
 OnAutoSizeChanged | Occurs when the value of the AutoSize property changes
 OnBackgroundChanged | Occurs when the value of the Background property changes
+**OnCharPress** | Raises the CharPress event
+**OnCharacterCasingChanged** | Occurs when the value of the CharacterCasing property changes
 OnClick | Occurs when the ButtonBase control is clicked
 OnDisabledBackgroundChanged | Occurs when the value of the DisabledBackground property changes
 OnDisabledChanged | Occurs when the value of the IsDisabled property changes
@@ -78,9 +80,13 @@ OnForegroundChanged | Occurs when the value of the Foreground property changes
 OnHeightChanged | Occurs when the value of the Height property changes
 OnLeave | Input focus loss event
 OnMarginChanged | Occurs when the value of the Margin property changes
+OnMaxLengthChanged | Occurs when the value of the MaxLength property changes
 OnPaddingChanged | Occurs when the value of the Padding property changes
 OnParentChanged | Occurs when the value of the Parent property changes
+**OnPasswordCharChanged** | Occurs when the value of the PasswordChar property changes
+**OnReadOnlyChanged** | Occurs when the value of the ReadOnly property changes
 OnTabIndexChanged | Occurs when a property value of TabIndex changes
 OnTabStopChanged | Occurs when a property value of TabStop changes
 OnTagChanged | Occurs when the value of the Tag property changes
+**OnTextChanged** | Occurs when the value of the Text property changes
 OnWidthChanged | Occurs when the value of the Width property changes
