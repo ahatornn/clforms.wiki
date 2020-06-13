@@ -40,6 +40,11 @@ TabIndex | int | Gets or sets the sequence for moving the TAB key between the co
 TabStop | bool | Gets or sets a value indicating whether the user can focus on the given control using the TAB key
 Tag | object | Gets or sets the object that contains data about the control  
 Width | int? | Gets or sets the width of the control
+Text | string | Gets or sets the text associated with this control
+MaxLength | int | Gets or sets the maximum number of characters that can be manually entered into the text box
+PasswordChar | char | Gets or sets the character used to mask characters of a password in the control
+ReadOnly | bool | Gets or sets a value indicating whether the contents of the TextBox control can be changed
+CharacterCasing | CharacterCasing | Gets or sets whether the TextBox control modifies the case of characters as they are typed
 
 ### Methods
 Syntax | Description
