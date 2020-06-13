@@ -3,3 +3,9 @@ Represents a collection of [MenuItemBase](https://github.com/Ahatornn/clforms/wi
 ```C#
 public class MenuItemCollection: IList<MenuItemBase>
 ```
+Derived IList\<MenuItemBase\>
+
+### Constructors
+Syntax | Description
+--- | --- 
+MenuItemCollection([MenuItemBase](https://github.com/Ahatornn/clforms/wiki/MenuItemBase) parent) | Initialize a new instance MenuItemCollection
