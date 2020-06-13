@@ -48,6 +48,7 @@ Syntax | Description
 --- | --- 
 AddContent([Control](https://github.com/Ahatornn/clforms/wiki/Control) content) | Adds the specified control to the control collection
 Arrange([Rect](https://github.com/Ahatornn/clforms/wiki/Rect)) | Positions child elements and determines a size for a `Control`. Parent elements call this method from their `Arrange(Rect)` implementation to form a recursive layout update
+**Close()** | Manually closes a Window
 InvalidateMeasure() | Invalidates the measurement state (layout) for the element
 InvalidateVisual() | Invalidates the rendering of the element, and forces a complete new layout pass. OnRender([IDrawingContext](https://github.com/Ahatornn/clforms/wiki/IDrawingContext)) is called after the layout cycle is completed
 Measure([Size](https://github.com/Ahatornn/clforms/wiki/Size)) | Updates `DesiredSize` of a `Control`. Parent elements call this method from their own `Measure(Size)` implementations to form a recursive layout update
@@ -55,16 +56,29 @@ OnRender([IDrawingContext](https://github.com/Ahatornn/clforms/wiki/IDrawingCont
 ParentWindow() | Gets the form the control is in
 RemoveContent([Control](https://github.com/Ahatornn/clforms/wiki/Control) content) | Remove the specified control to the control collection
 SetStyle(Action<Control>) | Defines actions with an element style
+**Show()** | Opens a window and returns without waiting for the newly opened window to close
+**ShowDialog()** | Opens a window and returns only when the newly opened window is closed
 
 ### Events
 Event | Description
 --- | --- 
+**OnActivated** | Occurs when the window showing on screen or after setting active window
 OnAutoSizeChanged | Occurs when the value of the AutoSize property changes
 OnBackgroundChanged | Occurs when the value of the Background property changes
+**OnClosed** | Occurs when the window was close
+**OnClosing** | Occurs when the window try closing
+**OnDialogResultChanged** | Occurs when the value of the DialogResult property changes
 OnForegroundChanged | Occurs when the value of the Foreground property changes
 OnHeightChanged | Occurs when the value of the Height property changes
+**OnHideTitleChanged** | Occurs when the value of the HideTitle property changes
+**OnKeyPressed** | Occurs when the key was pressed
+**OnMainMenuChanged** | Occurs when the value of the MainMenu property changes
 OnMarginChanged | Occurs when the value of the Margin property changes
 OnPaddingChanged | Occurs when the value of the Padding property changes
 OnParentChanged | Occurs when the value of the Parent property changes
+**OnStatusBarChanged** | Occurs when the value of the StatusBar property changes
 OnTagChanged | Occurs when the value of the Tag property changes
+**OnTitleChanged** | Occurs when the value of the Title property changes
 OnWidthChanged | Occurs when the value of the Width property changes
+**OnWindowStateChanged** | Occurs when the value of the WindowState property changes
+
