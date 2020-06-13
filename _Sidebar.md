@@ -32,6 +32,7 @@
     * [GroupBox](https://github.com/Ahatornn/clforms/wiki/GroupBox)
     * [Label](https://github.com/Ahatornn/clforms/wiki/Label)
     * [ListBox](https://github.com/Ahatornn/clforms/wiki/ListBox)
+    * [MainMenu](https://github.com/Ahatornn/clforms/wiki/MainMenu)
     * [MessageBox](https://github.com/Ahatornn/clforms/wiki/MessageBox)
     * [Panel](https://github.com/Ahatornn/clforms/wiki/Panel)
     * [ProgressBar](https://github.com/Ahatornn/clforms/wiki/ProgressBar)
