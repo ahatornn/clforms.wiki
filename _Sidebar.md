@@ -40,3 +40,4 @@
     * [StatusBar](https://github.com/Ahatornn/clforms/wiki/StatusBar)
     * [TextBox](https://github.com/Ahatornn/clforms/wiki/TextBox)
     * [TilePanel](https://github.com/Ahatornn/clforms/wiki/TilePanel)
+    * [Window](https://github.com/Ahatornn/clforms/wiki/Window)
