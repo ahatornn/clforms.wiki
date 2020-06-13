@@ -61,6 +61,7 @@ OnForegroundChanged | Occurs when the value of the Foreground property changes
 OnHeightChanged | Occurs when the value of the Height property changes
 OnLastChildFillChanged | Occurs when the value of the LastChildFill property changes
 OnMarginChanged | Occurs when the value of the Margin property changes
+**OnMnemonicForegroundChanged** | Occurs when the value of the MnemonicForeground property changes
 OnPaddingChanged | Occurs when the value of the Padding property changes
 OnParentChanged | Occurs when the value of the Parent property changes
 OnTagChanged | Occurs when the value of the Tag property changes
