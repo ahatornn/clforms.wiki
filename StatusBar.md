@@ -30,6 +30,7 @@ IsVisualValid | bool | Gets a value indicating whether the component is being re
 LastChildFill | bool | Gets or sets a value that indicates whether the last child element within a DockPanel stretches to fill the remaining available space
 Location | [Point](https://github.com/Ahatornn/clforms/wiki/Point) | Gets or sets the coordinates of the upper-left corner of the control relative to the upper-left corner of its container
 Margin | [Thickness](https://github.com/Ahatornn/clforms/wiki/Thickness) | Gets or sets the outer margin of an element
+**MnemonicForeground** | [Color](https://github.com/Ahatornn/clforms/wiki/Color) | Gets or sets a value indicating the color of the assigned character associated with accessing the buttons
 Padding | [Thickness](https://github.com/Ahatornn/clforms/wiki/Thickness) | Gets or sets a [Thickness](https://github.com/Ahatornn/clforms/wiki/Thickness) value that describes the amount of space between a control and its child element
 Parent | [ContentControl](https://github.com/Ahatornn/clforms/wiki/ContentControl) | Gets or sets the parent container of the control
 Tag | object | Gets or sets the object that contains data about the control  
