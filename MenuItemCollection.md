@@ -4,6 +4,7 @@ Represents a collection of [MenuItemBase](https://github.com/Ahatornn/clforms/wi
 public class MenuItemCollection: IList<MenuItemBase>
 ```
 Derived IList\<MenuItemBase\>
+> This class just overrides all the properties and methods of the `IList<MenuItemBase>`
 
 ### Constructors
 Syntax | Description
