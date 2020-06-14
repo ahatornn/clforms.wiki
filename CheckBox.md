@@ -1,4 +1,5 @@
 ### CheckBox
+[ClForms.Elements.CheckBox](https://github.com/Ahatornn/clforms/blob/master/ClForms/Elements/CheckBox.cs)  
 Represents a control to give the user an option, such as true/false or yes/no
 ```C#
 public class CheckBox: ButtonBase, IElementStyle<CheckBox>
