@@ -1,4 +1,5 @@
 ### HorizontalAlignment
+[ClForms.Common.HorizontalAlignment](https://github.com/Ahatornn/clforms/blob/master/ClForms/Common/HorizontalAlignment.cs)  
 Indicates where an element should be displayed on the horizontal axis relative to the allocated layout slot of the parent element
 ```C#
 public enum HorizontalAlignment
