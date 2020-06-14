@@ -1,4 +1,5 @@
 ### Window
+[ClForms.Elements.Window](https://github.com/Ahatornn/clforms/blob/master/ClForms/Elements/Window.cs)  
 Specifies the basic functionality of Window
 ```C#
 public class Window: WindowContentControl, IElementStyle<Window>
