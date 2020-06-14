@@ -1,4 +1,5 @@
 ### IFocusableControl
+[ClForms.Abstractions.IFocusableControl](https://github.com/Ahatornn/clforms/blob/master/ClForms/Abstractions/IFocusableControl.cs)  
 Specifies an interaction contract for all elements that take input focus
 ```C#
 public interface IFocusableControl
