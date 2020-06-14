@@ -1,4 +1,5 @@
 ### SizeType
+[ClForms.Common.Grid.SizeType](https://github.com/Ahatornn/clforms/blob/master/ClForms/Common/Grid/SizeType.cs)  
 Specifies how rows or columns of user interface (UI) elements should be sized relative to their container
 ```C#
 public enum SizeType
