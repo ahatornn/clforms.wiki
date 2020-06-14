@@ -1,3 +1,5 @@
+### Size
+[ClForms.Common.Size](https://github.com/Ahatornn/clforms/blob/master/ClForms/Common/Size.cs)  
 Implements a structure that is used to describe the size of an object
 ```C#
 public struct Size
