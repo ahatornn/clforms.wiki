@@ -1,4 +1,5 @@
 ### GlyphLabel
+[ClForms.Elements.GlyphLabel](https://github.com/Ahatornn/clforms/blob/master/ClForms/Elements/GlyphLabel.cs)  
 Represents a label with specified text of glyph
 ```C#
 public class GlyphLabel: Label, IElementStyle<GlyphLabel>
