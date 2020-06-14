@@ -1,4 +1,5 @@
 ### Label
+[ClForms.Elements.Label](https://github.com/Ahatornn/clforms/blob/master/ClForms/Elements/Label.cs)  
 Represents a standard Windows label
 ```C#
 public class Label: Control, IElementStyle<Label>
