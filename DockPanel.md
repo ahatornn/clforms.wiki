@@ -1,4 +1,5 @@
 ### DockPanel
+[ClForms.Elements.DockPanel](https://github.com/Ahatornn/clforms/blob/master/ClForms/Elements/DockPanel.cs)  
 Defines an area where you can arrange child elements either horizontally or vertically, relative to each other
 ```C#
 public class DockPanel: MultipleContentControl, IElementStyle<DockPanel>
