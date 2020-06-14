@@ -1,3 +1,5 @@
+### Color
+[ClForms.Themes.Color](https://github.com/Ahatornn/clforms/blob/master/ClForms/Themes/Color.cs)  
 Specifies constants that define foreground and background colors for the pseudographics interface
 ```C#
 public enum Color
