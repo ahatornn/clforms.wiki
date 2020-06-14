@@ -1,4 +1,5 @@
 ### MenuItemBase
+[ClForms.Elements.Abstractions.MenuItemBase](https://github.com/Ahatornn/clforms/blob/master/ClForms/Elements/Abstractions/MenuItemBase.cs)  
 Represents an individual item that is displayed within a [MainMenu](https://github.com/Ahatornn/clforms/wiki/MainMenu)
 ```C#
 public abstract class MenuItemBase
