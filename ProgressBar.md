@@ -1,4 +1,5 @@
 ### ProgressBar
+[ClForms.Elements.ProgressBar](https://github.com/Ahatornn/clforms/blob/master/ClForms/Elements/ProgressBar.cs)  
 Represents a Windows progress bar control
 ```C#
 public class ProgressBar: Control, IElementStyle<ProgressBar>
