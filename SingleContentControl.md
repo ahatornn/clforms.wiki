@@ -1,4 +1,5 @@
 ### SingleContentControl
+[ClForms.Elements.Abstractions.SingleContentControl](https://github.com/Ahatornn/clforms/blob/master/ClForms/Elements/Abstractions/SingleContentControl.cs)  
 Represents a control with a single piece of content of any control
 ```C#
 public abstract class SingleContentControl: ContentControl
