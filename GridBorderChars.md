@@ -1,4 +1,5 @@
 ### GridBorderChars
+[ClForms.Common.GridBorderChars](https://github.com/Ahatornn/clforms/blob/master/ClForms/Common/GridBorderChars.cs)  
 Defines border characters of table
 ```C#
 public class GridBorderChars: BorderChars
