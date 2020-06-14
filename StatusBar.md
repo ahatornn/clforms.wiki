@@ -1,4 +1,5 @@
 ### StatusBar
+[ClForms.Elements.StatusBar](https://github.com/Ahatornn/clforms/blob/master/ClForms/Elements/StatusBar.cs)  
 Represents a Windows status bar control
 ```C#
 public class StatusBar: DockPanel, IElementStyle<StatusBar>
