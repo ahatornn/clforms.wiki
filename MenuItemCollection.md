@@ -1,4 +1,5 @@
 ### MenuItemCollection
+[ClForms.Elements.Menu.MenuItemCollection](https://github.com/Ahatornn/clforms/blob/master/ClForms/Elements/Menu/MenuItemCollection.cs)  
 Represents a collection of [MenuItemBase](https://github.com/Ahatornn/clforms/wiki/MenuItemBase) objects
 ```C#
 public class MenuItemCollection: IList<MenuItemBase>
