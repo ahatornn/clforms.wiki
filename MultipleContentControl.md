@@ -1,4 +1,5 @@
 ### MultipleContentControl
+[ClForms.Elements.Abstractions.MultipleContentControl](https://github.com/Ahatornn/clforms/blob/master/ClForms/Elements/Abstractions/MultipleContentControl.cs)  
 Represents a control with a multiple pieces of content of any control
 ```C#
 public abstract class MultipleContentControl: ContentControl
