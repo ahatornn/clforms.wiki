@@ -1,4 +1,5 @@
 ### ControlState
+[ClForms.Common.ControlState](https://github.com/Ahatornn/clforms/blob/master/ClForms/Common/ControlState.cs)  
 Component size
 ```C#
 public enum ControlState
