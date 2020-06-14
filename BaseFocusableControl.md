@@ -1,4 +1,5 @@
 ### BaseFocusableControl
+[ClForms.Elements.Abstractions.BaseFocusableControl](https://github.com/Ahatornn/clforms/blob/master/ClForms/Elements/Abstractions/BaseFocusableControl.cs)  
 Specifies the basic functionality common to focusable controls
 ```C#
 public abstract class BaseFocusableControl: Control, IFocusableControl
