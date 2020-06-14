@@ -1,4 +1,5 @@
 ### TextBox
+[ClForms.Elements.TextBox](https://github.com/Ahatornn/clforms/blob/master/ClForms/Elements/TextBox.cs)  
 Represents a Windows text box control
 ```C#
 public class TextBox: BaseFocusableControl, IElementStyle<TextBox>, ICursorAdmit
