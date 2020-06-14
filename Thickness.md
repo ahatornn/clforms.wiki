@@ -1,4 +1,5 @@
 ### Thickness
+[ClForms.Common.Thickness](https://github.com/Ahatornn/clforms/blob/master/ClForms/Common/Thickness.cs)  
 Represents information about internal fields and fields associated with a user interface (UI) element
 ```C#
 public struct Thickness
