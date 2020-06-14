@@ -1,4 +1,5 @@
 ### WindowContentControl
+[ClForms.Elements.Abstractions.WindowContentControl](https://github.com/Ahatornn/clforms/blob/master/ClForms/Elements/Abstractions/WindowContentControl.cs)  
 Represents a window control with a single piece of content of any control
 ```C#
 public abstract class WindowContentControl: SingleContentControl
