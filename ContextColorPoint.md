@@ -1,3 +1,5 @@
+### ContextColorPoint
+[ClForms.Common.ContextColorPoint](https://github.com/Ahatornn/clforms/blob/master/ClForms/Common/ContextColorPoint.cs)  
 Describes the color of the background and text
 ```C#
 public struct ContextColorPoint
