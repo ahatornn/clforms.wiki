@@ -1,4 +1,5 @@
 ### GroupBox
+[ClForms.Elements.GroupBox](https://github.com/Ahatornn/clforms/blob/master/ClForms/Elements/GroupBox.cs)  
 Represents a Windows control that displays a frame around a control with an optional caption
 ```C#
 public class GroupBox: SingleContentControl, IElementStyle<GroupBox>
