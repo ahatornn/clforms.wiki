@@ -1,4 +1,5 @@
 ### DialogResult
+[ClForms.Common.DialogResult](https://github.com/Ahatornn/clforms/blob/master/ClForms/Common/DialogResult.cs)  
 Specifies identifiers to indicate the return value of a dialog box  
 ```C#
 public enum DialogResult
