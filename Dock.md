@@ -1,4 +1,5 @@
 ### Dock
+[ClForms.Common.Dock](https://github.com/Ahatornn/clforms/blob/master/ClForms/Common/Dock.cs)  
 Specifies the position and manner in which a control is docked
 ```C#
 public enum Dock
