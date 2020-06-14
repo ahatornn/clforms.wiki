@@ -1,4 +1,5 @@
 ### StackPanel
+[ClForms.Elements.StackPanel](https://github.com/Ahatornn/clforms/blob/master/ClForms/Elements/StackPanel.cs)  
 Arranges child elements into a single line that can be oriented horizontally or vertically
 ```C#
 public class StackPanel: MultipleContentControl, IElementStyle<StackPanel>
