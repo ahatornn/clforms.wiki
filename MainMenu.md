@@ -1,4 +1,5 @@
 ### MainMenu
+[ClForms.Elements.Menu.MainMenu](https://github.com/Ahatornn/clforms/blob/master/ClForms/Elements/Menu/MainMenu.cs)  
 Represents the menu structure of a window
 ```C#
 public class MainMenu: Control, IElementStyle<MainMenu>
