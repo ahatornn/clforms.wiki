@@ -1,4 +1,5 @@
 ### Panel
+[ClForms.Elements.Panel](https://github.com/Ahatornn/clforms/blob/master/ClForms/Elements/Panel.cs)  
 Used to group collections of controls
 ```C#
 public class Panel: SingleContentControl, IElementStyle<Panel>
