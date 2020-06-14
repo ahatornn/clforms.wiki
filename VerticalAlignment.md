@@ -1,4 +1,5 @@
 ### VerticalAlignment
+[ClForms.Common.VerticalAlignment](https://github.com/Ahatornn/clforms/blob/master/ClForms/Common/VerticalAlignment.cs)  
 Describes how a child element is vertically positioned or stretched within a parent's layout slot
 ```C#
 public enum VerticalAlignment
