@@ -1,3 +1,5 @@
+### Rect
+[ClForms.Common.Rect](https://github.com/Ahatornn/clforms/blob/master/ClForms/Common/Rect.cs)  
 Describes the width, height, and location of a rectangular area
 ```C#
 public struct Rect
