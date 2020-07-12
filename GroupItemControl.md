@@ -36,7 +36,7 @@ IsDisabled | bool | Gets or sets a value indicating whether the control cannot r
 IsFocus | bool | Gets or sets focus value of component
 IsMeasureValid | bool | Gets a value indicating whether component sizing was performed
 IsVisualValid | bool | Gets a value indicating whether the component is being re-rendered
-**Items** | GroupItemCollection | Gets all elements in GroupItemControl
+**Items** | [GroupItemCollection](https://github.com/Ahatornn/clforms/wiki/GroupItemCollection) | Gets all elements in GroupItemControl
 Location | [Point](https://github.com/Ahatornn/clforms/wiki/Point) | Gets or sets the coordinates of the upper-left corner of the control relative to the upper-left corner of its container
 Margin | [Thickness](https://github.com/Ahatornn/clforms/wiki/Thickness) | Gets or sets the outer margin of an element
 Padding | [Thickness](https://github.com/Ahatornn/clforms/wiki/Thickness) | Gets or sets a [Thickness](https://github.com/Ahatornn/clforms/wiki/Thickness) value that describes the amount of space between a control and its child element
@@ -67,10 +67,13 @@ Event | Description
 --- | --- 
 OnAutoSizeChanged | Occurs when the value of the AutoSize property changes
 OnBackgroundChanged | Occurs when the value of the Background property changes
-OnClick | Occurs when the ButtonBase control is clicked
 OnDisabledBackgroundChanged | Occurs when the value of the DisabledBackground property changes
 OnDisabledChanged | Occurs when the value of the IsDisabled property changes
 OnDisabledForegroundChanged | Occurs when the value of the DisabledForeground property changes
+**OnBorderCharsChanged** | Occurs when the value of the BorderChars property changes
+**OnBorderColorChanged** | Occurs when the value of the BorderColor property changes
+**OnBorderThicknessChanged** | Occurs when the value of the BorderThickness property changes
+**OnColumnsChanged** | Occurs when the value of the Columns property changes
 OnEnter | Input focus event
 OnFocusBackgroundChanged | Occurs when the value of the FocusBackground property changes
 OnFocusChanged | Occurs when the value of the IsFocus property changes
@@ -84,4 +87,6 @@ OnParentChanged | Occurs when the value of the Parent property changes
 OnTabIndexChanged | Occurs when a property value of TabIndex changes
 OnTabStopChanged | Occurs when a property value of TabStop changes
 OnTagChanged | Occurs when the value of the Tag property changes
+**OnTextAlignmentChanged** | Occurs when the value of the TextAlignment property changes
+**OnTextChanged** | Occurs when the value of the Text property changes
 OnWidthChanged | Occurs when the value of the Width property changes
