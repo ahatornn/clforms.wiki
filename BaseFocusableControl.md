@@ -61,7 +61,6 @@ Event | Description
 --- | --- 
 OnAutoSizeChanged | Occurs when the value of the AutoSize property changes
 OnBackgroundChanged | Occurs when the value of the Background property changes
-OnClick | Occurs when the ButtonBase control is clicked
 **OnDisabledBackgroundChanged** | Occurs when the value of the DisabledBackground property changes
 **OnDisabledChanged** | Occurs when the value of the IsDisabled property changes
 **OnDisabledForegroundChanged** | Occurs when the value of the DisabledForeground property changes
