@@ -26,6 +26,7 @@
     * [Button](https://github.com/Ahatornn/clforms/wiki/Button)
     * [Canvas](https://github.com/Ahatornn/clforms/wiki/Canvas)
     * [CheckBox](https://github.com/Ahatornn/clforms/wiki/CheckBox)
+    * [CheckBoxGroup](https://github.com/Ahatornn/clforms/wiki/CheckBoxGroup)
     * [DockPanel](https://github.com/Ahatornn/clforms/wiki/DockPanel)
     * [GlyphLabel](https://github.com/Ahatornn/clforms/wiki/GlyphLabel)
     * [Grid](https://github.com/Ahatornn/clforms/wiki/Grid)
