@@ -42,6 +42,7 @@ Location | [Point](https://github.com/Ahatornn/clforms/wiki/Point) | Gets or set
 Margin | [Thickness](https://github.com/Ahatornn/clforms/wiki/Thickness) | Gets or sets the outer margin of an element
 Padding | [Thickness](https://github.com/Ahatornn/clforms/wiki/Thickness) | Gets or sets a [Thickness](https://github.com/Ahatornn/clforms/wiki/Thickness) value that describes the amount of space between a control and its child element
 Parent | [ContentControl](https://github.com/Ahatornn/clforms/wiki/ContentControl) | Gets or sets the parent container of the control
+**SelectedIndex** | int | Gets or sets the zero-based index of the currently selected item in a RadioGroup
 TabIndex | int | Gets or sets the sequence for moving the TAB key between the controls inside the container
 TabStop | bool | Gets or sets a value indicating whether the user can focus on the given control using the TAB key
 Tag | object | Gets or sets the object that contains data about the control  
@@ -85,6 +86,7 @@ OnLeave | Input focus loss event
 OnMarginChanged | Occurs when the value of the Margin property changes
 OnPaddingChanged | Occurs when the value of the Padding property changes
 OnParentChanged | Occurs when the value of the Parent property changes
+**OnSelectedIndexChanged** | Occurs when the value of the SelectedIndex property changes
 OnTabIndexChanged | Occurs when a property value of TabIndex changes
 OnTabStopChanged | Occurs when a property value of TabStop changes
 OnTagChanged | Occurs when the value of the Tag property changes
