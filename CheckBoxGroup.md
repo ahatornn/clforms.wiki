@@ -42,7 +42,7 @@ Location | [Point](https://github.com/Ahatornn/clforms/wiki/Point) | Gets or set
 Margin | [Thickness](https://github.com/Ahatornn/clforms/wiki/Thickness) | Gets or sets the outer margin of an element
 Padding | [Thickness](https://github.com/Ahatornn/clforms/wiki/Thickness) | Gets or sets a [Thickness](https://github.com/Ahatornn/clforms/wiki/Thickness) value that describes the amount of space between a control and its child element
 Parent | [ContentControl](https://github.com/Ahatornn/clforms/wiki/ContentControl) | Gets or sets the parent container of the control
-**SelectedIndexes** | IEnumerable<int> | Gets or sets the zero-based index of the all selected items in a CheckBoxGroup
+**SelectedIndexes** | IEnumerable\<int\> | Gets or sets the zero-based index of the all selected items in a CheckBoxGroup
 TabIndex | int | Gets or sets the sequence for moving the TAB key between the controls inside the container
 TabStop | bool | Gets or sets a value indicating whether the user can focus on the given control using the TAB key
 Tag | object | Gets or sets the object that contains data about the control  
