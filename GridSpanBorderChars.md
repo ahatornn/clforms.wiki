@@ -59,9 +59,11 @@ VerticalInner | char | Returns the vertical inner line | c2, j2, k2, c4, k4, c5,
 ### Notes
 As default for [Grid](https://github.com/Ahatornn/clforms/wiki/Grid) GridSpanBorderChars equals
 ```C#
-new GridSpanBorderChars('┌', '─', '┐', '│', '│', '└', '─', '┘', '┬', '┤', '┴', '├', '│', '─', '┼', '┬', '┤', '┴', '├', '┌', '┐', '┘', '└');
+new GridSpanBorderChars('┌', '─', '┐', '│', '│', '└', '─', '┘', '┬', '┤', '┴', '├', 
+'│', '─', '┼', '┬', '┤', '┴', '├', '┌', '┐', '┘', '└');
 ```
 If you want to set borders like example above use next code
 ```C#
-new GridSpanBorderChars('╔', '═', '╗', '║', '║', '╚', '═', '╝', '╤', '╢', '╧', '╟', '│', '─', '┼', '┬', '┤', '┴', '├', '┌', '┐', '┘', '└');
+new GridSpanBorderChars('╔', '═', '╗', '║', '║', '╚', '═', '╝', '╤', '╢', '╧', '╟', 
+'│', '─', '┼', '┬', '┤', '┴', '├', '┌', '┐', '┘', '└');
 ```
