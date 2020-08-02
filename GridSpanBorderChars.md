@@ -14,13 +14,9 @@ GridSpanBorderChars(char topLeft, char topMiddle, char topRight, char middleLeft
 
 ### Properties
 
-x | a | b | c | d | e
---- |--- | --- |--- | --- |--- 
-1 | ╔ | ═ | ╤ | ═ | ╗
-2 | ║|   | │ |   | ║
-3 | ╟ | ─ | ┼ | ─ | ╢
-4 | ║|   | │ |   | ║
-5 | ╚ | ═ | ╧ | ═ | ╝
+x | a | b | c | d | e | f | j | h | i | j | k | l | m
+--- |--- | --- |--- | --- |--- |--- |--- |--- |--- |--- |--- |--- |---
+1 |   |   |   |   |  |  |  |  |  |  |  |  |  |  
 
 Name | Type | Description | Example cell
 --- | --- | --- | ---
