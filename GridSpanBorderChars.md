@@ -32,23 +32,23 @@ x | a | b | c | d | e | f | j | h | i | j | k | l | m
 
 Name | Type | Description | Example cell
 --- | --- | --- | ---
-BottomInner | char | Returns the inner line from bottom | 
-BottomLeft | char | Returns the bottom left corner character | 
-BottomMiddle | char | Returns the bottom middle character | 
-BottomRight | char | Returns the bottom right corner character | 
-CrossInner | char | Returns the cross of inner lines | 
-**CrossSpanBottomInner** | char | Returns the inner line with bottom spanned | 
-**CrossSpanCornerBottomInner** | char | Returns the inner line of right-bottom spanned corner | 
-**CrossSpanCornerLeftInner** | char | Returns the inner line of left-bottom spanned corner | 
-**CrossSpanCornerRightInner** | char | Returns the inner line of right-top spanned corner | 
-**CrossSpanCornerTopInner** | char | Returns the inner line of left-top spanned corner | 
-**CrossSpanLeftInner** | char | Returns the inner line with left spanned | 
-**CrossSpanRightInner** | char | Returns the inner line with right spanned | 
-**CrossSpanTopInner** | char | Returns the inner line with top spanned | 
-HorizontalInner | char | Returns the horizontal inner line | 
-LeftInner | char | Returns the inner line from left | 
-MiddleLeft | char | Returns the middle left character | 
-MiddleRight | char | Returns the middle right character | 
+BottomInner | char | Returns the inner line from bottom | c13, j13, k13
+BottomLeft | char | Returns the bottom left corner character | a13
+BottomMiddle | char | Returns the bottom middle character | b13, d13, e13, f13, h13, i13, j13, l13
+BottomRight | char | Returns the bottom right corner character | m13
+CrossInner | char | Returns the cross of inner lines | c3, k3, j7, c11, k11
+**CrossSpanBottomInner** | char | Returns the inner line with bottom spanned | j3, j9
+**CrossSpanCornerBottomInner** | char | Returns the inner line of right-bottom spanned corner | i9
+**CrossSpanCornerLeftInner** | char | Returns the inner line of left-bottom spanned corner | e9
+**CrossSpanCornerRightInner** | char | Returns the inner line of right-top spanned corner | i5
+**CrossSpanCornerTopInner** | char | Returns the inner line of left-top spanned corner | e5
+**CrossSpanLeftInner** | char | Returns the inner line with left spanned | e7, k7
+**CrossSpanRightInner** | char | Returns the inner line with right spanned | c7, i7
+**CrossSpanTopInner** | char | Returns the inner line with top spanned | j5, j11
+HorizontalInner | char | Returns the horizontal inner line | b3, d3, e3, f3, h3, i3, j3, l3, f5, h5, b7, l7, f9, h9, b11, d11, e11, f11, h11, i11, j11, l11
+LeftInner | char | Returns the inner line from left | a3, a7, a11
+MiddleLeft | char | Returns the middle left character | a2, a4, a5, a6, a8, a9, a10, a12
+MiddleRight | char | Returns the middle right character | m2, m4, m5, m6, m8, m9. m10, m12
 RightInner | char | Returns the inner line from right | 
 TopInner | char | Returns the inner line from top | 
 TopLeft | char | Returns the upper left corner character | 
