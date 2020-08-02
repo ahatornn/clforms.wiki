@@ -49,9 +49,9 @@ HorizontalInner | char | Returns the horizontal inner line | b3, d3, e3, f3, h3,
 LeftInner | char | Returns the inner line from left | a3, a7, a11
 MiddleLeft | char | Returns the middle left character | a2, a4, a5, a6, a8, a9, a10, a12
 MiddleRight | char | Returns the middle right character | m2, m4, m5, m6, m8, m9. m10, m12
-RightInner | char | Returns the inner line from right | 
-TopInner | char | Returns the inner line from top | 
-TopLeft | char | Returns the upper left corner character | 
-TopMiddle | char | Returns the upper middle character | 
-TopRight | char | Returns the upper right corner character | 
-VerticalInner | char | Returns the vertical inner line | 
+RightInner | char | Returns the inner line from right | m3, m7, m11
+TopInner | char | Returns the inner line from top | c1, j1, k1
+TopLeft | char | Returns the upper left corner character | a1
+TopMiddle | char | Returns the upper middle character | b1, d1, e1, f1, h1, i1, j1, l1
+TopRight | char | Returns the upper right corner character | m1
+VerticalInner | char | Returns the vertical inner line | c2, j2, k2, c4, k4, c5, k5, c6, e6, j6, i6, k6, c8, e8, j8, i8, k8, c9, k9, c10, k10,c12, j12, k12
