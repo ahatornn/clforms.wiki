@@ -55,3 +55,13 @@ TopLeft | char | Returns the upper left corner character | a1
 TopMiddle | char | Returns the upper middle character | b1, d1, e1, f1, h1, i1, j1, l1
 TopRight | char | Returns the upper right corner character | m1
 VerticalInner | char | Returns the vertical inner line | c2, j2, k2, c4, k4, c5, k5, c6, e6, j6, i6, k6, c8, e8, j8, i8, k8, c9, k9, c10, k10,c12, j12, k12
+
+### Notes
+As default for [Grid](https://github.com/Ahatornn/clforms/wiki/Grid) GridSpanBorderChars equals
+```C#
+new GridSpanBorderChars('┌', '─', '┐', '│', '│', '└', '─', '┘', '┬', '┤', '┴', '├', '│', '─', '┼', '┬', '┤', '┴', '├', '┌', '┐', '┘', '└');
+```
+If you want to set borders like example above use next code
+```C#
+new GridSpanBorderChars('╔', '═', '╗', '║', '║', '╚', '═', '╝', '╤', '╢', '╧', '╟', '│', '─', '┼', '┬', '┤', '┴', '├', '┌', '┐', '┘', '└');
+```
