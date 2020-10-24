@@ -22,7 +22,7 @@ BackgroundIsTransparent | bool | Gets a value indicating whether the Background 
 **BorderChars** | [GridSpanBorderChars](https://github.com/Ahatornn/clforms/wiki/GridSpanBorderChars) | Gets or sets a value of border chars
 **BorderColor** | [Color](https://github.com/Ahatornn/clforms/wiki/Color) | Gets or sets a value of the grid border
 Bounds | [Rect](https://github.com/Ahatornn/clforms/wiki/Rect) | Gets the size and location of the control including its nonclient elements, in points, relative to the parent control
-**ColumnHeaders** | ColumnHeaderCollection\<T\> | Gets the collection of all column headers that appear in the control
+**ColumnHeaders** | [ColumnHeaderCollection\<T\>](https://github.com/Ahatornn/clforms/wiki/ColumnHeaderCollection) | Gets the collection of all column headers that appear in the control
 **Columns** | int | Gets or sets the number of columns in the switch group
 DesiredSize | [Size](https://github.com/Ahatornn/clforms/wiki/Size) | Gets the size that this element computed during the measure pass of the layout process
 DisabledBackground | [Color](https://github.com/Ahatornn/clforms/wiki/Color) | Gets or sets a value to display of background when the control is disabled
