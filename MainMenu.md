@@ -47,6 +47,7 @@ Syntax | Description
 Arrange([Rect](https://github.com/Ahatornn/clforms/wiki/Rect)) | Positions child elements and determines a size for a `Control`. Parent elements call this method from their `Arrange(Rect)` implementation to form a recursive layout update
 **Close()** | Manually closes a MainMenu
 InvalidateMeasure() | Invalidates the measurement state (layout) for the element
+InvalidateMeasureIfAutoSize() | Invalidates the measurement state (layout) for the element if AutoSize property is true otherwise invalidates the rendering of the element
 InvalidateVisual() | Invalidates the rendering of the element, and forces a complete new layout pass. 
 **FindAndClick(ConsoleKeyInfo keyInfo)** | Trying to find an item associated with the specified ConsoleKeyInfo
 Measure([Size](https://github.com/Ahatornn/clforms/wiki/Size)) | Updates `DesiredSize` of a `Control`. Parent elements call this method from their own `Measure(Size)` implementations to form a recursive layout update
