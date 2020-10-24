@@ -5,7 +5,7 @@ Represents a Windows list view control, which displays a collection of items tha
 public abstract class ListView<T>: BaseFocusableControl, IElementStyle<ListView<T>>
 ```
 Inheritance [Control](https://github.com/Ahatornn/clforms/wiki/Control) -> [BaseFocusableControl](https://github.com/Ahatornn/clforms/wiki/BaseFocusableControl) -> ListView\<T\>  
-Derived [IElementStyle](https://github.com/Ahatornn/clforms/wiki/IElementStyle)\<ListView\>  
+Derived [IElementStyle](https://github.com/Ahatornn/clforms/wiki/IElementStyle)\<ListView\<T\>\>  
 
 ### Constructors
 Syntax | Description
