@@ -19,7 +19,7 @@ Name | Type | Description
 AutoSize | bool | Gets or sets a value indicating whether the control is resized in accordance with its contents
 Background | [Color](https://github.com/Ahatornn/clforms/wiki/Color) | Gets or sets a brush that describes the background of a control
 BackgroundIsTransparent | bool | Gets a value indicating whether the Background has `Color.NotSet`
-**BorderChars** | GridSpanBorderChars | Gets or sets a value of border chars
+**BorderChars** | [GridSpanBorderChars](https://github.com/Ahatornn/clforms/wiki/GridSpanBorderChars) | Gets or sets a value of border chars
 **BorderColor** | [Color](https://github.com/Ahatornn/clforms/wiki/Color) | Gets or sets a value of the grid border
 Bounds | [Rect](https://github.com/Ahatornn/clforms/wiki/Rect) | Gets the size and location of the control including its nonclient elements, in points, relative to the parent control
 **ColumnHeaders** | ColumnHeaderCollection\<T\> | Gets the collection of all column headers that appear in the control
