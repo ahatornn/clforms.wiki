@@ -33,6 +33,7 @@
     * [GroupBox](https://github.com/Ahatornn/clforms/wiki/GroupBox)
     * [Label](https://github.com/Ahatornn/clforms/wiki/Label)
     * [ListBox](https://github.com/Ahatornn/clforms/wiki/ListBox)
+    * [ListView](https://github.com/Ahatornn/clforms/wiki/ListView)
     * [MainMenu](https://github.com/Ahatornn/clforms/wiki/MainMenu)
     * [MessageBox](https://github.com/Ahatornn/clforms/wiki/MessageBox)
     * [Panel](https://github.com/Ahatornn/clforms/wiki/Panel)
