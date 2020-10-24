@@ -40,7 +40,7 @@ IsDisabled | bool | Gets or sets a value indicating whether the control cannot r
 IsFocus | bool | Gets or sets focus value of component
 IsMeasureValid | bool | Gets a value indicating whether component sizing was performed
 IsVisualValid | bool | Gets a value indicating whether the component is being re-rendered
-**Items** | ListViewItemCollection\<T\> | Gets a collection containing all items in the control
+**Items** | [ListViewItemCollection\<T\>](https://github.com/Ahatornn/clforms/wiki/ListViewItemCollection) | Gets a collection containing all items in the control
 Location | [Point](https://github.com/Ahatornn/clforms/wiki/Point) | Gets or sets the coordinates of the upper-left corner of the control relative to the upper-left corner of its container
 Margin | [Thickness](https://github.com/Ahatornn/clforms/wiki/Thickness) | Gets or sets the outer margin of an element
 Padding | [Thickness](https://github.com/Ahatornn/clforms/wiki/Thickness) | Gets or sets a [Thickness](https://github.com/Ahatornn/clforms/wiki/Thickness) value that describes the amount of space between a control and its child element
