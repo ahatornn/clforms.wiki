@@ -60,8 +60,12 @@ SetStyle(Action<Control>) | Defines actions with an element style
 ### Events
 Event | Description
 --- | --- 
+**OnAutoSelectChanged** | Occurs when the value of the AutoSelect property changes
 OnAutoSizeChanged | Occurs when the value of the AutoSize property changes
 OnBackgroundChanged | Occurs when the value of the Background property changes
+**OnBorderCharsChanged** | Occurs when the value of the BorderChars property changes
+**OnBorderColorChanged** | Occurs when the value of the BorderColor property changes
+**OnColumnsChanged** | Occurs when the value of the <see cref="Columns" /> property changes
 OnDisabledBackgroundChanged | Occurs when the value of the DisabledBackground property changes
 OnDisabledChanged | Occurs when the value of the IsDisabled property changes
 OnDisabledForegroundChanged | Occurs when the value of the DisabledForeground property changes
@@ -70,12 +74,22 @@ OnFocusBackgroundChanged | Occurs when the value of the FocusBackground property
 OnFocusChanged | Occurs when the value of the IsFocus property changes
 OnFocusForegroundChanged | Occurs when the value of the FocusForeground property changes
 OnForegroundChanged | Occurs when the value of the Foreground property changes
+**OnHeaderForegroundChanged** | Occurs when the value of the HeaderForeground property changes
 OnHeightChanged | Occurs when the value of the Height property changes
+**OnItemClick** | Occurs when clicked on selected item
+**OnItemDraw** | Occurs when the any items will draw
+**OnItemDrawing** | Occurs when the any items drawing
 OnLeave | Input focus loss event
 OnMarginChanged | Occurs when the value of the Margin property changes
 OnPaddingChanged | Occurs when the value of the Padding property changes
 OnParentChanged | Occurs when the value of the Parent property changes
+**OnSelectedIndexChanged** | Occurs when the value of the SelectedIndex property changes
+**OnShowGridLineChanged** | Occurs when the value of the ShowGridLine property changes
+**OnShowSummaryChanged** | Occurs when the value of the ShowSummary property changes
+**OnSummaryTextChanged** | Occurs when the value of the SummaryText property changes
 OnTabIndexChanged | Occurs when a property value of TabIndex changes
 OnTabStopChanged | Occurs when a property value of TabStop changes
 OnTagChanged | Occurs when the value of the Tag property changes
+**OnTextAlignmentChanged** | Occurs when the value of the TextAlignment property changes
+**OnTextChanged** | Occurs when the value of the Text property changes
 OnWidthChanged | Occurs when the value of the Width property changes
