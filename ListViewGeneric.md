@@ -15,31 +15,46 @@ ListView() | Initialize a new instance ListView
 ### Properties
 Name | Type | Description
 --- | --- | --- 
+**AutoSelect** | bool | Gets or sets a value indicating whether set SelectedIndex to first visible item after component focused if current SelectedIndex value is -1
 AutoSize | bool | Gets or sets a value indicating whether the control is resized in accordance with its contents
 Background | [Color](https://github.com/Ahatornn/clforms/wiki/Color) | Gets or sets a brush that describes the background of a control
 BackgroundIsTransparent | bool | Gets a value indicating whether the Background has `Color.NotSet`
+**BorderChars** | GridSpanBorderChars | Gets or sets a value of border chars
+**BorderColor** | [Color](https://github.com/Ahatornn/clforms/wiki/Color) | Gets or sets a value of the grid border
 Bounds | [Rect](https://github.com/Ahatornn/clforms/wiki/Rect) | Gets the size and location of the control including its nonclient elements, in points, relative to the parent control
+**ColumnHeaders** | ColumnHeaderCollection\<T\> | Gets the collection of all column headers that appear in the control
+**Columns** | int | Gets or sets the number of columns in the switch group
 DesiredSize | [Size](https://github.com/Ahatornn/clforms/wiki/Size) | Gets the size that this element computed during the measure pass of the layout process
 DisabledBackground | [Color](https://github.com/Ahatornn/clforms/wiki/Color) | Gets or sets a value to display of background when the control is disabled
 DisabledForeground | [Color](https://github.com/Ahatornn/clforms/wiki/Color) | Gets or sets a value to display of text color when the control is disabled
 DrawingContext | [IDrawingContext](https://github.com/Ahatornn/clforms/wiki/IDrawingContext) | Gets a value of the drawing context
+**FirstVisibleItemIndex** | int | Gets the index of first visible item
 FocusBackground | [Color](https://github.com/Ahatornn/clforms/wiki/Color) | Focused component background color
 FocusForeground | [Color](https://github.com/Ahatornn/clforms/wiki/Color) | Focused component text color
 Foreground | [Color](https://github.com/Ahatornn/clforms/wiki/Color) | Gets or sets a brush that describes the text of a control
 ForegroundIsTransparent | bool | Gets a value indicating whether the Foreground has `Color.NotSet`
+**HeaderForeground** | [Color](https://github.com/Ahatornn/clforms/wiki/Color) | Gets or sets a color that describes the foreground of a control headers
 Height | int? | Gets or sets the height of the control
 Id | long | Gets a value of the control's identifier
 IsDisabled | bool | Gets or sets a value indicating whether the control cannot respond to user interaction
 IsFocus | bool | Gets or sets focus value of component
 IsMeasureValid | bool | Gets a value indicating whether component sizing was performed
 IsVisualValid | bool | Gets a value indicating whether the component is being re-rendered
+**Items** | ListViewItemCollection\<T\> | Gets a collection containing all items in the control
 Location | [Point](https://github.com/Ahatornn/clforms/wiki/Point) | Gets or sets the coordinates of the upper-left corner of the control relative to the upper-left corner of its container
 Margin | [Thickness](https://github.com/Ahatornn/clforms/wiki/Thickness) | Gets or sets the outer margin of an element
 Padding | [Thickness](https://github.com/Ahatornn/clforms/wiki/Thickness) | Gets or sets a [Thickness](https://github.com/Ahatornn/clforms/wiki/Thickness) value that describes the amount of space between a control and its child element
 Parent | [ContentControl](https://github.com/Ahatornn/clforms/wiki/ContentControl) | Gets or sets the parent container of the control
+**SelectedIndex** | int | Gets or sets the index of the selected item in a ListView control
+**ShowGridLine** | bool | Gets or sets a value indicating whether grid lines appear between the columns containing the items in the control
+**ShowSummary** | bool | Gets or sets a value indicating whether show summary area for SummaryText
+**SummaryText** | string | Gets or sets the summary text in the bottom of control
 TabIndex | int | Gets or sets the sequence for moving the TAB key between the controls inside the container
 TabStop | bool | Gets or sets a value indicating whether the user can focus on the given control using the TAB key
 Tag | object | Gets or sets the object that contains data about the control  
+**Text** | string | Gets or sets the text associated with this control
+**TextAlignment** | [TextAlignment](https://github.com/Ahatornn/clforms/wiki/TextAlignment) | Gets or sets the horizontal alignment of the text associated with this control
+**VisibleItems** | IEnumerable\<T\> | Gets the all visible items
 Width | int? | Gets or sets the width of the control
 
 ### Methods
