@@ -25,7 +25,10 @@ private void BtnClick(object sender, System.EventArgs e)
 You can find more examples of using the button in [this project](https://github.com/Ahatornn/clforms/tree/master/Examples/Elements/ButtonsApp/Forms)  
 
 ### Remarks
-A Button can be clicked by using ENTER key, or SPACEBAR if the button has focus.
+A Button can be clicked by using ENTER key, or SPACEBAR if the button has focus.  
+The **Background** property as default equals `Application.SystemColors.ButtonFace` value. The **Foreground** property as default equals `Application.SystemColors.ButtonText` value. The **DisabledBackground** property as default equals `Application.SystemColors.ButtonInactiveFace` value. The **DisabledForeground** property as default equals `Application.SystemColors.ButtonInactiveText` value. The **FocusBackground** property as default equals `Application.SystemColors.ButtonFocusedFace` value. The **FocusForeground** property as default equals `Application.SystemColors.ButtonFocusedText` value. All values defined in [DefaultSystemColors](https://github.com/Ahatornn/clforms/blob/master/ClForms/Themes/DefaultSystemColors.cs).  
+As default left and right **Padding** equals 2 points and **TextAlignment** property is [TextAlignment](https://github.com/Ahatornn/clforms/wiki/TextAlignment).Center.  
+When you display a form using the *ShowDialog* method, you can use the **DialogResult** property of a button to specify the return value of *ShowDialog*.
 
 ### Constructors
 Syntax | Description
