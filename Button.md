@@ -7,6 +7,26 @@ public class Button: ButtonBase, IElementStyle<Button>
 Inheritance [Control](https://github.com/Ahatornn/clforms/wiki/Control) -> [BaseFocusableControl](https://github.com/Ahatornn/clforms/wiki/BaseFocusableControl) -> [ButtonBase](https://github.com/Ahatornn/clforms/wiki/ButtonBase) -> Button  
 Derived [IElementStyle](https://github.com/Ahatornn/clforms/wiki/IElementStyle)\<Button\>  
 
+### Examples
+The following code example creates a Button, sets its Text property to "Button text", and adds event handler
+```C#
+var btn = new Button("Button text");
+btn.OnClick += BtnClick;
+…
+private void BtnClick(object sender, System.EventArgs e)
+{
+    if(sender is Button btn)
+    {
+        MessageBox.Show($"Button text is {btn.Text}");
+    }
+}
+
+```
+You can find more examples of using the button in [this project](https://github.com/Ahatornn/clforms/tree/master/Examples/Elements/ButtonsApp/Forms)  
+
+### Remarks
+A Button can be clicked by using ENTER key, or SPACEBAR if the button has focus.
+
 ### Constructors
 Syntax | Description
 --- | --- 
