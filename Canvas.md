@@ -25,7 +25,7 @@ private void CanvasPaint(object sender, PaintEventArgs e)
     // put your business logic here
 }
 ```
-You can find more examples of using the button in [this project](https://github.com/Ahatornn/clforms/tree/master/Examples/Maze/MazeEditor)  
+You can find more examples of using the Canvas in [this project](https://github.com/Ahatornn/clforms/tree/master/Examples/Maze/MazeEditor)  
 
 ### Remarks
 You can't  put any controls into Canvas control. Use `OnPaint` event for draw chars. The **Background** property as default equals `Application.SystemColors.WindowBackground` value. The **Foreground** property as default equals `Application.SystemColors.WindowForeground` value. All values defined in [DefaultSystemColors](https://github.com/Ahatornn/clforms/blob/master/ClForms/Themes/DefaultSystemColors.cs).  
