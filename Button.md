@@ -8,6 +8,8 @@ Inheritance [Control](https://github.com/Ahatornn/clforms/wiki/Control) -> [Base
 Derived [IElementStyle](https://github.com/Ahatornn/clforms/wiki/IElementStyle)\<Button\>  
 
 ### Examples
+<img src="https://github.com/Ahatornn/clforms/blob/master/Images/example_button.gif" />  
+
 The following code example creates a Button, sets its Text property to "Button text", and adds event handler
 ```C#
 var btn = new Button("Button text");
