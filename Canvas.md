@@ -8,7 +8,7 @@ Inheritance [Control](https://github.com/Ahatornn/clforms/wiki/Control) -> Canva
 Derived [IElementStyle](https://github.com/Ahatornn/clforms/wiki/IElementStyle)\<Canvas\>  
 
 ### Examples
-<img src="https://github.com/Ahatornn/clforms/blob/master/Images/example_button.gif" />  
+<img src="https://github.com/Ahatornn/clforms/blob/master/Images/example_canvas.gif" />  
 
 The following code example creates a Canvas, sets its size, adds event handler for `OnPaint` and adds it to a Panel.
 ```C#
@@ -26,6 +26,9 @@ private void CanvasPaint(object sender, PaintEventArgs e)
 }
 ```
 You can find more examples of using the button in [this project](https://github.com/Ahatornn/clforms/tree/master/Examples/Maze/MazeEditor)  
+
+### Remarks
+You can't  put any controls into Canvas control. Use `OnPaint` event for draw chars. The **Background** property as default equals `Application.SystemColors.WindowBackground` value. The **Foreground** property as default equals `Application.SystemColors.WindowForeground` value. All values defined in [DefaultSystemColors](https://github.com/Ahatornn/clforms/blob/master/ClForms/Themes/DefaultSystemColors.cs).  
 
 ### Constructors
 Syntax | Description
