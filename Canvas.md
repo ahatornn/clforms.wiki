@@ -7,6 +7,26 @@ public class Canvas: Control, IElementStyle<Canvas>
 Inheritance [Control](https://github.com/Ahatornn/clforms/wiki/Control) -> Canvas  
 Derived [IElementStyle](https://github.com/Ahatornn/clforms/wiki/IElementStyle)\<Canvas\>  
 
+### Examples
+<img src="https://github.com/Ahatornn/clforms/blob/master/Images/example_button.gif" />  
+
+The following code example creates a Canvas, sets its size, adds event handler for `OnPaint` and adds it to a Panel.
+```C#
+canvas1 = new Canvas()
+{
+    Width = 45,
+    Height = 15,
+};
+canvas1.OnPaint += CanvasPaint;
+panel1.AddContent(canvas1);
+…
+private void CanvasPaint(object sender, PaintEventArgs e)
+{
+    // put your business logic here
+}
+```
+You can find more examples of using the button in [this project](https://github.com/Ahatornn/clforms/tree/master/Examples/Maze/MazeEditor)  
+
 ### Constructors
 Syntax | Description
 --- | --- 
