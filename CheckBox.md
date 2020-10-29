@@ -7,6 +7,28 @@ public class CheckBox: ButtonBase, IElementStyle<CheckBox>
 Inheritance [Control](https://github.com/Ahatornn/clforms/wiki/Control) -> [BaseFocusableControl](https://github.com/Ahatornn/clforms/wiki/BaseFocusableControl) -> [ButtonBase](https://github.com/Ahatornn/clforms/wiki/ButtonBase) -> Button  
 Derived [IElementStyle](https://github.com/Ahatornn/clforms/wiki/IElementStyle)\<CheckBox\>  
 
+### Examples
+<img src="https://github.com/Ahatornn/clforms/blob/master/Images/example_checkbox.gif" />  
+
+The following code example creates a CheckBox, sets its Text property to "Click me", and adds event handler `OnCheckedChanged`
+```C#
+var cb1 = new CheckBox("Click me");
+cb1.OnCheckedChanged += CheckedChanged;
+panel1.AddContent(cb1);
+…
+private void CheckedChanged(object sender, PropertyChangedEventArgs<bool> e)
+{
+    // put your business logic here
+}
+```
+You can find more examples of using the button in [this project](https://github.com/Ahatornn/clforms/tree/master/Examples/Elements/ButtonsApp/Forms)  
+
+### Remarks
+A CheckBox can be clicked by using ENTER key, or SPACEBAR if the button has focus.  
+The **Background** property as default equals `Color.NotSet` value (transparent). The **Foreground** property as default equals `Application.SystemColors.ButtonText` value. All values defined in [DefaultSystemColors](https://github.com/Ahatornn/clforms/blob/master/ClForms/Themes/DefaultSystemColors.cs).  
+The `ThreeState` property determines whether the control supports two or three states. Use the Checked property to get or set the value of a two-state CheckBox control and use the `CheckState` property to get or set the value of a three-state CheckBox control.
+> If the ThreeState property is set to true, the Checked property will return true for either a checked or indeterminate state.  
+
 ### Constructors
 Syntax | Description
 --- | --- 
