@@ -10,14 +10,21 @@ Derived [IElementStyle](https://github.com/Ahatornn/clforms/wiki/IElementStyle)\
 ### Examples
 <img src="https://github.com/Ahatornn/clforms/blob/master/Images/example_checkboxgroup.gif" />  
 
-The following code example creates a CheckBoxGroup, sets its Text property to "CheckBoxGroup panel" AutoSize to `false`, and adds event handler `OnSelectedCheckedChanged`
+The following code example creates a CheckBoxGroup, sets its Text property to "CheckBoxGroup panel" AutoSize to `false`, Columns to 3, and adds event handler `OnSelectedCheckedChanged`. Also adds items for checking.
 ```C#
 var cbg1 = new CheckBoxGroup()
 {
     Text = "CheckBoxGroup panel",
     AutoSize = false,
+    Columns = 3,
 };
 cbg1.OnSelectedCheckedChanged += SelectedCheckedHandler;
+
+cbg1.Items.Add("January");
+cbg1.Items.Add("February");
+cbg1.Items.Add("March");
+cbg1.Items.Add("April", isDisabled: true);
+
 panel1.AddContent(cbg1);
 …
 private void SelectedCheckedHandler(object sender, SelectedItemCheckedEventArgs e)
@@ -25,13 +32,11 @@ private void SelectedCheckedHandler(object sender, SelectedItemCheckedEventArgs 
     // put your business logic here
 }
 ```
-You can find more examples of using the button in [this project](https://github.com/Ahatornn/clforms/tree/master/Examples/Elements/ButtonsApp/Forms)  
+You can find more examples of using the button in [this project](https://github.com/Ahatornn/clforms/tree/master/Examples/Elements/GroupsApp)  
 
 ### Remarks
-A CheckBox can be clicked by using ENTER key, or SPACEBAR if the button has focus.  
-The **Background** property as default equals `Color.NotSet` value (transparent). The **Foreground** property as default equals `Application.SystemColors.ButtonText` value. All values defined in [DefaultSystemColors](https://github.com/Ahatornn/clforms/blob/master/ClForms/Themes/DefaultSystemColors.cs).  
-The `ThreeState` property determines whether the control supports two or three states. Use the Checked property to get or set the value of a two-state CheckBox control and use the `CheckState` property to get or set the value of a three-state CheckBox control.
-> If the ThreeState property is set to true, the Checked property will return true for either a checked or indeterminate state.  
+An item can be clicked by using ENTER key, or SPACEBAR if the CheckBoxGroup has focus.  
+The **Background** and  **Foreground** properties as default equals `Color.NotSet` value (transparent). All values defined in [DefaultSystemColors](https://github.com/Ahatornn/clforms/blob/master/ClForms/Themes/DefaultSystemColors.cs).    
 
 ### Constructors
 Syntax | Description
