@@ -7,6 +7,37 @@ public class DockPanel: MultipleContentControl, IElementStyle<DockPanel>
 Inheritance [Control](https://github.com/Ahatornn/clforms/wiki/Control) -> [ContentControl](https://github.com/Ahatornn/clforms/wiki/ContentControl) -> [MultipleContentControl](https://github.com/Ahatornn/clforms/wiki/MultipleContentControl) -> DockPanel  
 Derived [IElementStyle](https://github.com/Ahatornn/clforms/wiki/IElementStyle)\<DockPanel\>  
 
+### Examples
+<img src="https://github.com/Ahatornn/clforms/blob/master/Images/example_dockpanel.gif" />  
+
+The following code example creates a DockPanel and adds 3 labels with different [Dock](https://github.com/Ahatornn/clforms/wiki/Dock) properties
+```C#
+var panel = new DockPanel();
+panel.AddContent(new Label("Content1")
+{
+    Background = Color.Magenta,
+    Foreground = Color.White,
+    Margin = new Thickness(1, 1, 1, 0),
+}, Dock.Top);
+panel.AddContent(new Label("Content2")
+{
+    Background = Color.Magenta,
+    Foreground = Color.White,
+    Margin = new Thickness(1),
+}, Dock.Left);
+panel.AddContent(new Label("Content3")
+{
+    Background = Color.Magenta,
+    Foreground = Color.White,
+    Margin = new Thickness(1),
+}, Dock.Right);
+```
+You can find more examples of using the button in [this project](https://github.com/Ahatornn/clforms/tree/master/Examples/Elements/PanelsApp)  
+
+### Remarks
+A DockPanel contains a collection of Control objects, which are in the cast to list DockPanel control.  
+If you set the `LastChildFill` property to true, the last child element of a DockPanel always fills the remaining space, regardless of any other dock value that you set on the last child element. To dock a child element in another direction, you must set the `LastChildFill` property to false, which is the default setting and must also specify an explicit dock direction for the last child element.
+
 ### Constructors
 Syntax | Description
 --- | --- 
