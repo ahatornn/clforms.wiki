@@ -24,7 +24,7 @@ private void CheckedChanged(object sender, PropertyChangedEventArgs<bool> e)
 You can find more examples of using the button in [this project](https://github.com/Ahatornn/clforms/tree/master/Examples/Elements/ButtonsApp/Forms)  
 
 ### Remarks
-A CheckBox can be clicked by using ENTER key, or SPACEBAR if the button has focus.  
+A CheckBox can be clicked by using ENTER key, or SPACEBAR if the ChackBox has focus.  
 The **Background** property as default equals `Color.NotSet` value (transparent). The **Foreground** property as default equals `Application.SystemColors.ButtonText` value. All values defined in [DefaultSystemColors](https://github.com/Ahatornn/clforms/blob/master/ClForms/Themes/DefaultSystemColors.cs).  
 The `ThreeState` property determines whether the control supports two or three states. Use the Checked property to get or set the value of a two-state CheckBox control and use the `CheckState` property to get or set the value of a three-state CheckBox control.
 > If the ThreeState property is set to true, the Checked property will return true for either a checked or indeterminate state.  
