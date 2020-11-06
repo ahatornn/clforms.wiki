@@ -32,7 +32,7 @@ panel.AddContent(new Label("Content3")
     Margin = new Thickness(1),
 }, Dock.Right);
 ```
-You can find more examples of using the button in [this project](https://github.com/Ahatornn/clforms/tree/master/Examples/Elements/PanelsApp)  
+You can find more examples of using the DockPanel in [this project](https://github.com/Ahatornn/clforms/tree/master/Examples/Elements/PanelsApp)  
 
 ### Remarks
 A DockPanel contains a collection of Control objects, which are in the cast to list DockPanel control.  
