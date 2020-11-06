@@ -32,7 +32,7 @@ private void SelectedCheckedHandler(object sender, SelectedItemCheckedEventArgs 
     // put your business logic here
 }
 ```
-You can find more examples of using the button in [this project](https://github.com/Ahatornn/clforms/tree/master/Examples/Elements/GroupsApp)  
+You can find more examples of using the CheckBoxGroup in [this project](https://github.com/Ahatornn/clforms/tree/master/Examples/Elements/GroupsApp)  
 
 ### Remarks
 An item can be clicked by using ENTER key, or SPACEBAR if the CheckBoxGroup has focus.  
