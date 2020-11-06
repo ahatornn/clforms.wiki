@@ -21,7 +21,7 @@ private void CheckedChanged(object sender, PropertyChangedEventArgs<bool> e)
     // put your business logic here
 }
 ```
-You can find more examples of using the button in [this project](https://github.com/Ahatornn/clforms/tree/master/Examples/Elements/ButtonsApp/Forms)  
+You can find more examples of using the CheckBox in [this project](https://github.com/Ahatornn/clforms/tree/master/Examples/Elements/ButtonsApp/Forms)  
 
 ### Remarks
 A CheckBox can be clicked by using ENTER key, or SPACEBAR if the ChackBox has focus.  
