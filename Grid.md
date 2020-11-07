@@ -7,6 +7,55 @@ public class Grid: MultipleContentControl, IElementStyle<Grid>
 Inheritance [Control](https://github.com/Ahatornn/clforms/wiki/Control) -> [ContentControl](https://github.com/Ahatornn/clforms/wiki/ContentControl) -> [MultipleContentControl](https://github.com/Ahatornn/clforms/wiki/MultipleContentControl) -> Grid  
 Derived [IElementStyle](https://github.com/Ahatornn/clforms/wiki/IElementStyle)\<Grid\>  
 
+### Examples
+<img src="https://github.com/Ahatornn/clforms/blob/master/Images/example_grid.png" />  
+
+The following example demonstrates how to create a grid. In this case, the grid defines two `ColumnDefinition` elements and two `RowDefinition` elements that host child content.
+```C#
+var grid = new Grid
+{
+    Width = 70,
+    Margin = new Thickness(0, 1),
+    ShowGridLine = true,
+    BorderColor = Color.Yellow,
+};
+grid.RowDefinitions.Add(new RowDefinition(SizeType.Absolute, 3));
+grid.RowDefinitions.Add(new RowDefinition(SizeType.AutoSize));
+
+grid.ColumnDefinitions.Add(new ColumnDefinition(SizeType.Percent, 60));
+grid.ColumnDefinitions.Add(new ColumnDefinition(SizeType.Percent, 40));
+
+var lb1 = new Label
+{
+    WordWrap = true,
+    Text = "Panel is a simple control using to group collections of controls…",
+};
+grid.AddContent(lb1, column: 0, row: 0, columnSpan: 2);
+
+var targetPanel = new Panel()
+{
+    VerticalContentAlignment = VerticalAlignment.Center,
+    HorizontalContentAlignment = HorizontalAlignment.Center,
+    Background = Color.DarkMagenta,
+};
+targetPanel.AddContent(new Label("Content")
+{
+    Background = Color.Magenta,
+    Foreground = Color.White,
+});
+grid.AddContent(targetPanel, column: 0, row: 1);
+
+var descriptionLabel = new Label("Let's check how to…")
+{
+    Margin = new Thickness(1, 0, 0, 0),
+    WordWrap = true,
+};
+grid.AddContent(descriptionLabel, 1, 1);
+```
+
+### Remarks
+A Grid contains a collection of Control objects, which are in the cast to list Grid control.
+
 ### Constructors
 Syntax | Description
 --- | --- 
