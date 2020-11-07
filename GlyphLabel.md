@@ -7,6 +7,20 @@ public class GlyphLabel: Label, IElementStyle<GlyphLabel>
 Inheritance [Control](https://github.com/Ahatornn/clforms/wiki/Control) -> [Label](https://github.com/Ahatornn/clforms/wiki/Label) -> GlyphLabel  
 Derived [IElementStyle](https://github.com/Ahatornn/clforms/wiki/IElementStyle)\<GlyphLabel\>  
 
+### Examples
+<img src="https://github.com/Ahatornn/clforms/blob/master/Images/example_glyphlabel.png" />  
+
+The following code example creates a GlyphLabel, sets its Glyph and Text properties and adds it to a StatusBar.
+```C#
+statusBar1.AddContent(new GlyphLabel("[↔↕]", "Move") { GlyphForeground = Color.DarkBlue });
+statusBar1.AddContent(new GlyphLabel("[Space]", "Set") { GlyphForeground = Color.DarkBlue });
+statusBar1.AddContent(new GlyphLabel("[Del]", "Remove") { GlyphForeground = Color.DarkBlue });
+```
+You can find more examples of using the GlyphLabel in [this project](https://github.com/Ahatornn/clforms/tree/master/Examples/Maze/MazeEditor)  
+
+### Remarks
+As default the `Glyph` property is empty, also `GlyphForeground` property is Color.NotSet.
+
 ### Constructors
 Syntax | Description
 --- | --- 
