@@ -36,7 +36,7 @@ You can find more examples of using the CheckBoxGroup in [this project](https://
 
 ### Remarks
 An item can be clicked by using ENTER key, or SPACEBAR if the CheckBoxGroup has focus.  
-The **Background** and  **Foreground** properties as default equals `Color.NotSet` value (transparent). All values defined in [DefaultSystemColors](https://github.com/Ahatornn/clforms/blob/master/ClForms/Themes/DefaultSystemColors.cs).    
+The **Background** and  **Foreground** properties as default equals `Color.NotSet` value (transparent).  
 
 ### Constructors
 Syntax | Description
