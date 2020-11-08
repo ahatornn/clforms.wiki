@@ -54,7 +54,8 @@ grid.AddContent(descriptionLabel, 1, 1);
 ```
 
 ### Remarks
-A Grid contains a collection of Control objects, which are in the cast to list Grid control.
+A Grid contains a collection of Control objects, which are in the cast to list Grid control.  
+Child elements of a Grid are drawn in the order in which they appear in markup or code. As a consequence, layered order (also known as z-order) can be achieved when elements share the same coordinates.
 
 ### Constructors
 Syntax | Description
