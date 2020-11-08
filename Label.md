@@ -7,6 +7,26 @@ public class Label: Control, IElementStyle<Label>
 Inheritance [Control](https://github.com/Ahatornn/clforms/wiki/Control) -> Label  
 Derived [IElementStyle](https://github.com/Ahatornn/clforms/wiki/IElementStyle)\<Label\>  
 
+### Examples
+<img src="https://github.com/Ahatornn/clforms/blob/master/Images/example_label.gif" />  
+
+The following code example creates a Label, sets its Text, WordWrap, Background, Foreground and Margin properties. The label is added to the Window.
+```C#
+var targetLabel = new Label
+{
+    WordWrap = true,
+    Foreground = Color.NotSet,
+    Background = Color.NotSet,
+    Text = "Now look at an example how to use…",
+    Margin = new Thickness(0, 0, 0, 1),
+};
+AddContent(targetLabel);
+```
+You can find more examples of using the Label in [this project](https://github.com/Ahatornn/clforms/tree/master/Examples/Elements/WindowApp)  
+
+### Remarks
+
+
 ### Constructors
 Syntax | Description
 --- | --- 
