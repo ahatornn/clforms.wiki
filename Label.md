@@ -18,14 +18,14 @@ var targetLabel = new Label
     Foreground = Color.NotSet,
     Background = Color.NotSet,
     Text = "Now look at an example how to use…",
-    Margin = new Thickness(0, 0, 0, 1),
+    Margin = new Thickness(left: 0, top: 0, right: 0, bottom: 1),
 };
 AddContent(targetLabel);
 ```
 You can find more examples of using the Label in [this project](https://github.com/Ahatornn/clforms/tree/master/Examples/Elements/WindowApp)  
 
 ### Remarks
-
+Label is designed to be lightweight, and is geared specifically at integrating small portions of flow content into a user interface (UI). Label is optimized for single-line display, and provides good performance for displaying up to a few lines of content.
 
 ### Constructors
 Syntax | Description
