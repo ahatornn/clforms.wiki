@@ -7,6 +7,35 @@ public class GroupBox: SingleContentControl, IElementStyle<GroupBox>
 Inheritance [Control](https://github.com/Ahatornn/clforms/wiki/Control) -> [ContentControl](https://github.com/Ahatornn/clforms/wiki/ContentControl) -> [SingleContentControl](https://github.com/Ahatornn/clforms/wiki/SingleContentControl) -> GroupBox  
 Derived [IElementStyle](https://github.com/Ahatornn/clforms/wiki/IElementStyle)\<GroupBox\>  
 
+### Examples
+<img src="https://github.com/Ahatornn/clforms/blob/master/Images/example_groupbox.gif" />  
+
+The following code example instantiates and creates a GroupBox and panel control. The panel is added to the group box and the group box is added to the Window.
+```C#
+var targetBox = new GroupBox()
+{
+    Background = Color.DarkMagenta,
+    Text = "Header",
+};
+
+var contentPanel = new Panel
+{
+    VerticalContentAlignment = VerticalAlignment.Center,
+    HorizontalContentAlignment = HorizontalAlignment.Center,
+};
+contentPanel.AddContent(new Label("Content")
+{
+    Background = Color.Magenta,
+    Foreground = Color.White,
+});
+targetBox.AddContent(contentPanel);
+AddContent(targetBox);
+```
+You can find more examples of using the CheckBoxGroup in [this project](https://github.com/Ahatornn/clforms/tree/master/Examples/Elements/PanelsApp)  
+
+### Remarks
+The GroupBox displays a frame around a group of controls with or without a caption. Use a GroupBox to logically group a collection of controls on a form. The group box is a container control that can be used to define groups of controls.
+
 ### Constructors
 Syntax | Description
 --- | --- 
