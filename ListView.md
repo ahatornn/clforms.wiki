@@ -8,6 +8,34 @@ Inheritance [Control](https://github.com/Ahatornn/clforms/wiki/Control) -> [Base
 Derived [IElementStyle](https://github.com/Ahatornn/clforms/wiki/IElementStyle)\<ListView\>  
 > ListView is derived from ListView\<T\> where T defines the type of item in the list. For a ListView, this type is `object`. You can use ListView\<T\> with the desired type T to get the items immediately in the needed type 
 
+### Examples
+<img src="https://github.com/Ahatornn/clforms/blob/master/Images/example_listview.gif" />  
+
+The following code example creates a ListView control with three Item objects. The example also creates ColumnHeader objects to display the details view.
+```C#
+var targetListView = new ListView<CountryInfo>()
+{
+    ShowGridLine = true,
+    ShowSummary = true,
+    BorderColor = Color.Black,
+    SummaryText = "Use [Tab], [↓] or [↑]",
+    Text = "Counties",
+    TextAlignment = TextAlignment.Center,
+    AutoSelect = true,
+    HeaderForeground = Color.Cyan,
+};
+targetListView.Items.AddRange(MainWindow.CountryInfos);
+targetListView.Items.AddRange(MainWindow.CountryInfos);
+targetListView.ColumnHeaders.Add("Country", x => x.Country);
+targetListView.ColumnHeaders.Add("Gdp", x => x.Gdp.ToString(), width: 6, TextAlignment.Right);
+targetListView.ColumnHeaders.Add("Ppl", x => x.Population.ToString(), width: 9, TextAlignment.Right);
+targetListView.OnItemDraw += TargetListViewItemDraw;
+```
+You can find more examples of using the Label in [this project](https://github.com/Ahatornn/clforms/tree/master/Examples/Elements/ListViewApp)  
+
+### Remarks
+The Add method of the ListBox.[ItemCollection](https://github.com/Ahatornn/clforms/wiki/ItemCollection) class enables you to add items to the ListBox. The Add method can accept any object when adding a member to the ListBox. Use generic ListBox<> for accept specified object as ListBox items. When an object is being added to the ListBox, the control uses the text defined in the `ToString` method of the object unless a member name within the object is specified in the `FormatString` property.
+
 ### Constructors
 Syntax | Description
 --- | --- 
