@@ -25,16 +25,23 @@ var targetListView = new ListView<CountryInfo>()
     HeaderForeground = Color.Cyan,
 };
 targetListView.Items.AddRange(MainWindow.CountryInfos);
-targetListView.Items.AddRange(MainWindow.CountryInfos);
 targetListView.ColumnHeaders.Add("Country", x => x.Country);
 targetListView.ColumnHeaders.Add("Gdp", x => x.Gdp.ToString(), width: 6, TextAlignment.Right);
 targetListView.ColumnHeaders.Add("Ppl", x => x.Population.ToString(), width: 9, TextAlignment.Right);
 targetListView.OnItemDraw += TargetListViewItemDraw;
+…
+private void TargetListViewItemDraw(object sender, ListBoxItemStyleEventArgs<CountryInfo> e)
+{
+    if (targetListView.Items.IndexOf(e.Item) % 2 == 0)
+    {
+        e.Foreground = Color.White;
+    }
+}
 ```
 You can find more examples of using the Label in [this project](https://github.com/Ahatornn/clforms/tree/master/Examples/Elements/ListViewApp)  
 
 ### Remarks
-The Add method of the ListBox.[ItemCollection](https://github.com/Ahatornn/clforms/wiki/ItemCollection) class enables you to add items to the ListBox. The Add method can accept any object when adding a member to the ListBox. Use generic ListBox<> for accept specified object as ListBox items. When an object is being added to the ListBox, the control uses the text defined in the `ToString` method of the object unless a member name within the object is specified in the `FormatString` property.
+You can use the ListView control in a variety of ways. The control can be used to display information from an application, a database, or a text file. The ListView can also be used to obtain information from the user, such as selecting a set of files to process. ListView provides a large number of properties that provide flexibility in appearance and behavior. 
 
 ### Constructors
 Syntax | Description
