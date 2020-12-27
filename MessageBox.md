@@ -9,10 +9,12 @@ One of the [DialogResult](https://github.com/Ahatornn/clforms/wiki/DialogResult)
 
 The following code example instantiates and creates a MessageBox with caption, text, icon and buttons.
 ```C#
+…
 MessageBox.Show("Warning caption is here", 
     "This is a message box with the specified text, caption, icon and buttons…", 
     MessageBoxIcon.Warning, 
     MessageBoxButtons.YesNoCancel);
+…
 ```
 You can find more examples of using the CheckBoxGroup in [this project](https://github.com/Ahatornn/clforms/tree/master/Examples/Elements/ButtonsApp)  
 
