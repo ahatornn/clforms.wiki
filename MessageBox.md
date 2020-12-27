@@ -4,23 +4,26 @@ Displays a message window which presents a message to the user. It is a modal wi
 #### Returns
 One of the [DialogResult](https://github.com/Ahatornn/clforms/wiki/DialogResult) values
 
-#### Examples
+### Examples
+<img src="https://github.com/Ahatornn/clforms/blob/master/Images/example_messageBox.gif" />  
+
+The following code example instantiates and creates a MessageBox with caption, text, icon and buttons.
 ```C#
-var messageBoxResult = MessageBox.Show("Some caption", "Some text", 
-           MessageBoxIcon.Question, MessageBoxButtons.YesNoCancel);
-if (messageBoxResult == DialogResult.Cancel)
-{
-    // action
-}
-if (messageBoxResult == DialogResult.No)
-{
-    // action
-}
-if (messageBoxResult == DialogResult.Yes)
-{
-    // action
-}
+MessageBox.Show("Warning caption is here", 
+    "This is a message box with the specified text, caption, icon and buttons…", 
+    MessageBoxIcon.Warning, 
+    MessageBoxButtons.YesNoCancel);
 ```
+You can find more examples of using the CheckBoxGroup in [this project](https://github.com/Ahatornn/clforms/tree/master/Examples/Elements/ButtonsApp)  
+
+### Remarks
+A message box is a prefabricated modal dialog box that displays a text message to a user. You show a message box by calling the static Show method of the MessageBox class. The text message that is displayed is the string argument that you pass to Show.  
+
+You can also use a message box to ask a user a question. The user answers by clicking one of several buttons that you specify to display by using the [MessageBoxButtons](https://github.com/Ahatornn/clforms/wiki/MessageBoxButtons) enumeration. You can pass this enumeration to several overloads of the Show method. The default value of the [MessageBoxButtons](https://github.com/Ahatornn/clforms/wiki/MessageBoxButtons) enumeration is `OK`.  
+
+You can determine which button a user clicks by examining the value that Show returns. The return value is a value of the [DialogResult](https://github.com/Ahatornn/clforms/wiki/DialogResult) enumeration, where each value equates to one of the buttons that a message box can display. The default value for message box is `OK` because OK is the default message box button. However, some overloads of the Show method enable you to provide a different [DialogResult](https://github.com/Ahatornn/clforms/wiki/DialogResult) default value.  
+
+Message boxes can communicate information and can ask questions that have varying degrees of importance. Message boxes use icons to indicate importance. For example, icons can indicate whether the message is informational, is a warning, or is important. The [MessageBoxIcon](https://github.com/Ahatornn/clforms/wiki/MessageBoxIcon) enumeration encapsulates the set of possible message box icons. By default, a message box does not display an icon. However, you can pass a [MessageBoxIcon](https://github.com/Ahatornn/clforms/wiki/MessageBoxIcon) value to one of several Show method overloads in order to specify that the message box includes an icon.
 
 #### Parameters
 Name | Description
