@@ -7,6 +7,29 @@ public class Panel: SingleContentControl, IElementStyle<Panel>
 Inheritance [Control](https://github.com/Ahatornn/clforms/wiki/Control) -> [ContentControl](https://github.com/Ahatornn/clforms/wiki/ContentControl) -> [SingleContentControl](https://github.com/Ahatornn/clforms/wiki/SingleContentControl) -> Panel  
 Derived [IElementStyle](https://github.com/Ahatornn/clforms/wiki/IElementStyle)\<Panel\>  
 
+### Examples
+<img src="https://github.com/Ahatornn/clforms/blob/master/Images/example_panel.gif" />  
+
+The following code example creates a Panel control and adds a Label.
+```C#
+var targetPanel = new Panel()
+{
+    VerticalContentAlignment = VerticalAlignment.Center,
+    HorizontalContentAlignment = HorizontalAlignment.Center,
+    Background = Color.DarkMagenta,
+};
+targetPanel.AddContent(new Label("Content")
+{
+    Background = Color.Magenta,
+    Foreground = Color.White,
+});
+```
+You can find more examples of using the CheckBoxGroup in [this project](https://github.com/Ahatornn/clforms/tree/master/Examples/Elements/PanelsApp)  
+
+### Remarks
+A Panel is a control that contains other control. If You want to group collections of controls use [CheckBoxGroup](https://github.com/Ahatornn/clforms/wiki/CheckBoxGroup), [RadioGroup](https://github.com/Ahatornn/clforms/wiki/RadioGroup), [DockPanel](https://github.com/Ahatornn/clforms/wiki/DockPanel) or [StackPanel](https://github.com/Ahatornn/clforms/wiki/StackPanel).  
+The Panel control does not display a caption. If you need a control similar to a Panel that can display a caption, see the [GroupBox](https://github.com/Ahatornn/clforms/wiki/GroupBox) control.
+
 ### Constructors
 Syntax | Description
 --- | --- 
