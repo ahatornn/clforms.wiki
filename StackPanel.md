@@ -7,6 +7,34 @@ public class StackPanel: MultipleContentControl, IElementStyle<StackPanel>
 Inheritance [Control](https://github.com/Ahatornn/clforms/wiki/Control) -> [ContentControl](https://github.com/Ahatornn/clforms/wiki/ContentControl) -> [MultipleContentControl](https://github.com/Ahatornn/clforms/wiki/MultipleContentControl) -> StackPanel  
 Derived [IElementStyle](https://github.com/Ahatornn/clforms/wiki/IElementStyle)\<StackPanel\>  
 
+### Examples
+<img src="https://github.com/Ahatornn/clforms/blob/master/Images/example_stackPanel.gif" />  
+
+The following code example creates a StackPanel with Horizontal value of the Orientation property and two Labels inside
+```C#
+var targetPanel = new StackPanel(Orientation.Horizontal)
+{
+    Background = Color.DarkMagenta,
+    AutoSize = false,
+};
+targetPanel.AddContent(new Label("Content1")
+{
+    Background = Color.Magenta,
+    Foreground = Color.White,
+    Margin = new Thickness(1),
+});
+targetPanel.AddContent(new Label("Content2")
+{
+    Background = Color.Magenta,
+    Foreground = Color.White,
+    Margin = new Thickness(1),
+});
+```
+You can find more examples of using the CheckBox in [this project](https://github.com/Ahatornn/clforms/tree/master/Examples/Elements/PanelsApp)  
+
+### Remarks
+The default value is Horizontal of content that is contained in a StackPanel.
+
 ### Constructors
 Syntax | Description
 --- | --- 
