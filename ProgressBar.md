@@ -7,6 +7,27 @@ public class ProgressBar: Control, IElementStyle<ProgressBar>
 Inheritance [Control](https://github.com/Ahatornn/clforms/wiki/Control) -> ProgressBar  
 Derived [IElementStyle](https://github.com/Ahatornn/clforms/wiki/IElementStyle)\<ProgressBar\>  
 
+### Examples
+<img src="https://github.com/Ahatornn/clforms/blob/master/Images/example_progressBar.gif" />  
+
+The following code example creates a ProgressBar control.
+```C#
+var targetProgressBar = new ProgressBar()
+{
+    Minimum = 0,
+    Maximum = 200,
+    Value = 50,
+    SelectedBackground = Color.DarkBlue,
+    Background = Color.Gray,
+};
+```
+You can find more examples of using the CheckBoxGroup in [this project](https://github.com/Ahatornn/clforms/tree/master/Examples/Elements/ButtonsApp)  
+
+### Remarks
+The `Maximum` and `Minimum` properties define the range of values to represent the progress of a task. The `Minimum` property is typically set to a value of 0, and the `Maximum` property is typically set to a value indicating the completion of a task. For example, to properly display the progress when copying a group of files, the `Maximum` property could be set to the total number of files to be copied.  
+
+The `Value` property represents the progress that the application has made toward completing the operation. The value displayed by the ProgressBar only approximates the current value of the `Value` property. Based on the size of the ProgressBar, the `Value` property determines when to display the next block or increase the size of the bar.
+
 ### Constructors
 Syntax | Description
 --- | --- 
