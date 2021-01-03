@@ -7,6 +7,35 @@ public class RadioGroup: GroupItemControl, IElementStyle<RadioGroup>
 Inheritance [Control](https://github.com/Ahatornn/clforms/wiki/Control) -> [BaseFocusableControl](https://github.com/Ahatornn/clforms/wiki/BaseFocusableControl) -> [GroupItemControl](https://github.com/Ahatornn/clforms/wiki/GroupItemControl) -> RadioGroup  
 Derived [IElementStyle](https://github.com/Ahatornn/clforms/wiki/IElementStyle)\<RadioGroup\>  
 
+### Examples
+<img src="https://github.com/Ahatornn/clforms/blob/master/Images/example_radioGroup.gif" />  
+
+The following code example creates and initializes the RadioGroup control with three columns and some items. 
+```C#
+var targetPanel = new RadioGroup()
+{
+    Text = "RadioGroup panel",
+    TextAlignment = TextAlignment.Left,
+    AutoSize = false,
+    Columns = 3,
+};
+targetPanel.Items.Add("January");
+targetPanel.Items.Add("February");
+targetPanel.Items.Add("March");
+targetPanel.Items.Add("April", isDisabled: true);
+targetPanel.Items.Add("May");
+…
+targetPanel.OnSelectedIndexChanged += PanelSelectedIndexChanged;
+…
+private void PanelSelectedIndexChanged(object sender, PropertyChangedEventArgs<int> e)
+{
+    var value = targetPanel.Items[e.NewValue];
+    MessageBox.Show($"{value.Text} was checked");
+}
+…
+```
+You can find more examples of using the RadioButton in [this project](https://github.com/Ahatornn/clforms/tree/master/Examples/Elements/GroupsApp)  
+
 ### Constructors
 Syntax | Description
 --- | --- 
