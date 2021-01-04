@@ -7,6 +7,25 @@ public class StatusBar: DockPanel, IElementStyle<StatusBar>
 Inheritance [Control](https://github.com/Ahatornn/clforms/wiki/Control) -> [ContentControl](https://github.com/Ahatornn/clforms/wiki/ContentControl) -> [MultipleContentControl](https://github.com/Ahatornn/clforms/wiki/MultipleContentControl) -> [DockPanel](https://github.com/Ahatornn/clforms/wiki/DockPanel) -> StatusBar  
 Derived [IElementStyle](https://github.com/Ahatornn/clforms/wiki/IElementStyle)\<StatusBar\>
 
+### Examples
+<img src="https://github.com/Ahatornn/clforms/blob/master/Images/example_statusBar.gif" />  
+
+The following code example creates a StatusBar control with buttons.
+```C#
+var statusBar1 = new StatusBar();
+statusBar1.AddHelpButton();
+statusBar1.AddContent(new GlyphLabel("[↔↕]", "Move") { GlyphForeground = Color.DarkBlue });
+statusBar1.AddContent(new GlyphLabel("[Space]", "Set") { GlyphForeground = Color.DarkBlue });
+statusBar1.AddContent(new GlyphLabel("[Del]", "Remove") { GlyphForeground = Color.DarkBlue });
+statusBar1.AddContent(new Label("X=1, Y=1"), Dock.Right);
+StatusBar = statusBar1;
+```
+You can find more examples of using the StatusBar in [this project](https://github.com/Ahatornn/clforms/tree/master/Examples/Maze/MazeEditor)  
+
+### Remarks
+The default StatusBar has no buttons. To add panels to a StatusBar you can use the AddContent method. To append Help button use AddHelpButton method.
+
+
 ### Constructors
 Syntax | Description
 --- | --- 
