@@ -17,7 +17,7 @@ statusBar1.AddHelpButton();
 statusBar1.AddContent(new GlyphLabel("[↔↕]", "Move") { GlyphForeground = Color.DarkBlue });
 statusBar1.AddContent(new GlyphLabel("[Space]", "Set") { GlyphForeground = Color.DarkBlue });
 statusBar1.AddContent(new GlyphLabel("[Del]", "Remove") { GlyphForeground = Color.DarkBlue });
-statusBar1.AddContent(new Label("X=1, Y=1"), Dock.Right);
+statusBar1.AddLabel("X=1, Y=1", Dock.Right);
 StatusBar = statusBar1;
 ```
 You can find more examples of using the StatusBar in [this project](https://github.com/Ahatornn/clforms/tree/master/Examples/Maze/MazeEditor)  
