@@ -25,7 +25,6 @@ You can find more examples of using the StatusBar in [this project](https://gith
 ### Remarks
 The default StatusBar has no buttons. To add panels to a StatusBar you can use the AddContent method. To append Help button use AddHelpButton method.
 
-
 ### Constructors
 Syntax | Description
 --- | --- 
