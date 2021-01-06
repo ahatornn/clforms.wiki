@@ -7,6 +7,53 @@ public class TextBox: BaseFocusableControl, IElementStyle<TextBox>, ICursorAdmit
 Inheritance [Control](https://github.com/Ahatornn/clforms/wiki/Control) -> [BaseFocusableControl](https://github.com/Ahatornn/clforms/wiki/BaseFocusableControl) -> TextBox  
 Derived [IElementStyle](https://github.com/Ahatornn/clforms/wiki/IElementStyle)\<TextBox\>, [ICursorAdmit](https://github.com/Ahatornn/clforms/wiki/ICursorAdmit)
 
+### Examples
+<img src="https://github.com/Ahatornn/clforms/blob/master/Images/example_textBox.gif" />  
+
+The following code example creates the TextBox controls.
+```C#
+var tb1 = new TextBox()
+{
+    CharacterCasing = CharacterCasing.Lower,
+    Text = "Character casing is Lower",
+    Tag = "CharacterCasing is modifies the …",
+};
+tb1.OnEnter += ShowDescriptionByControlEnter;
+grid.AddContent(tb1, col: 0, row: 1);
+…
+var tb4 = new TextBox()
+{
+    PasswordChar = '●',
+    Text = "Password char was set",
+    Tag = "PasswordChar has character used to …",
+};
+tb4.OnTextChanged += TextChanged;
+grid.AddContent(tb4, col: 0, row: 4);
+…
+private void ShowDescriptionByControlEnter(object sender, EventArgs e)
+{
+    if (sender is TextBox textBox)
+    {
+        descriptionCodeLabel.Text = textBox.Tag?.ToString();
+    }
+}
+…
+private void TextChanged(object sender, PropertyChangedEventArgs<string> e)
+{
+    if (sender is TextBox textBox)
+    {
+        textBox.Tag = $"PasswordChar has character … text is: '{e.NewValue}'";
+        ShowDescriptionByControlEnter(sender, EventArgs.Empty);
+    }
+}
+```
+You can find more examples of using the TextBox in [this project](https://github.com/Ahatornn/clforms/tree/master/Examples/Elements/WindowApp)  
+
+### Remarks
+With the TextBox control, the user can enter text in an application. Typically, a TextBox control is used to display, or accept as input, a single line of text.  
+
+You can limit the amount of text entered into a TextBox control by setting the `MaxLength` property to a specific number of characters. TextBox controls can also be used to accept passwords and other sensitive information. You can use the `PasswordChar` property to mask characters entered in a single-line version of the control. Use the `CharacterCasing` property to enable the user to type only uppercase, only lowercase, or a combination of uppercase and lowercase characters into the TextBox control.
+
 ### Constructors
 Syntax | Description
 --- | --- 
