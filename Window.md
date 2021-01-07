@@ -7,6 +7,42 @@ public class Window: WindowContentControl, IElementStyle<Window>
 Inheritance [Control](https://github.com/Ahatornn/clforms/wiki/Control) -> [ContentControl](https://github.com/Ahatornn/clforms/wiki/ContentControl) -> [SingleContentControl](https://github.com/Ahatornn/clforms/wiki/SingleContentControl) -> [WindowContentControl](https://github.com/Ahatornn/clforms/wiki/WindowContentControl) -> Window  
 Derived [IElementStyle](https://github.com/Ahatornn/clforms/wiki/IElementStyle)\<Window\>  
 
+### Examples
+<img src="https://github.com/Ahatornn/clforms/blob/master/Images/windowExample.gif" />  
+
+The following example creates a new instance of a Form and calls the ShowDialog method to display the form as a dialog box.
+```C#
+public partial class MazeDimensionWindow: Window
+{
+    public MazeDimensionWindow()
+    {
+        OnKeyPressed += KeyPressed;
+    }
+…
+    private void KeyPressed(object sender, KeyPressedEventArgs e)
+    {
+        if (e.KeyInfo.Key == ConsoleKey.DownArrow)
+        {
+            …
+        }
+…
+    }
+…
+}
+…
+var dialogWnd = new MazeDimensionWindow();
+if (dialogWnd.ShowDialog() == DialogResult.OK)
+{
+…
+}
+```
+You can find more examples of using the TextBox in [this project](https://github.com/Ahatornn/clforms/tree/master/Examples/Elements/WindowApp)  
+
+### Remarks
+A Window is a representation of any window displayed in your application. Using the properties available in the Window class, you can determine the appearance, size, color or dialog box you are creating. The `Title` property allows you to specify the caption of the window in the title bar.  
+
+In addition to properties, you can use the methods of the class to manipulate a form. For example, you can use the `ShowDialog` method to show a form as a modal dialog box.
+
 ### Constructors
 Syntax | Description
 --- | --- 
