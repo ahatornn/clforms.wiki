@@ -7,6 +7,19 @@ public class TilePanel: Canvas, IElementStyle<TilePanel>
 Inheritance [Control](https://github.com/Ahatornn/clforms/wiki/Control) -> [Canvas](https://github.com/Ahatornn/clforms/wiki/Canvas) -> TilePanel  
 Derived [IElementStyle](https://github.com/Ahatornn/clforms/wiki/IElementStyle)\<TilePanel\>  
 
+### Examples
+<img src="https://github.com/Ahatornn/clforms/blob/master/Images/example_tilePanel.gif" />  
+
+The following code example creates the TilePanel control.
+```C#
+var targetPanel = new TilePanel('░')
+{
+    Background = Color.DarkMagenta,
+    Foreground = Color.Cyan,
+};
+```
+You can find more examples of using the TextBox in [this project](https://github.com/Ahatornn/clforms/tree/master/Examples/Elements/PanelsApp)  
+
 ### Constructors
 Syntax | Description
 --- | --- 
